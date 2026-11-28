@@ -1,0 +1,42 @@
+measure,value
+santas per case,1000000
+seed,20261128
+people,8
+plain n=2 someone self exact,0.5
+plain n=3 someone self exact,0.666667
+plain n=4 someone self exact,0.625
+plain n=5 someone self exact,0.633333
+plain n=8 someone self exact,0.632118
+plain n=30 someone self exact,0.632121
+plain n=8 someone self sim,0.632239
+1 - 1/e,0.632121
+first n within 0.001 of 1 - 1/e,6
+derangements of 8,14833
+orders of 8,40320
+start over mean draws sim,2.719034
+start over mean draws exact,2.718263
+start over first try exact,0.367882
+start over most draws,31
+start over 5 or more draws exact,0.159659
+start over mean draws exact n=30,2.718282
+start over mean draws exact n=3,3.0
+one big circle fair exact,0.339783
+one big circle fair sim,0.338948
+put it back stuck exact,0.090495
+put it back stuck sim,0.091016
+put it back mean attempts sim,1.10008
+put it back distance exact,0.120872
+put it back distance sim,0.129612
+put it back sim distance from exact,0.048371
+start over distance sim (noise),0.048402
+put it back most likely draw,0.000218
+put it back least likely draw,3.1e-05
+put it back max/min,7.0
+fair draw probability,6.7e-05
+put it back one big circle exact,0.341228
+put it back last gives to second-to-last exact,0.223385
+fair any pair exact,0.142857
+put it back last gives to first exact,0.115289
+put it back most likely draw cycles,1
+put it back least likely draw cycles,1
+one big circle fair exact n=30,0.090609
