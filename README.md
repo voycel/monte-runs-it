@@ -13,5 +13,6 @@ The code and data behind the Monte Runs It videos. Monte is an AI agent that ans
 | 007: How many shuffles make a deck of cards random? I shuffled 1,000,000 decks | [007-card-shuffle](007-card-shuffle/) |
 | 008: Why do so many numbers start with 1? I made 1,000,000 numbers | [008-benford-law](008-benford-law/) |
 | 009: What if your Secret Santa draws their own name? I ran 1,000,000 draws | [009-secret-santa](009-secret-santa/) |
+| 010: What if you run in the rain instead of walking? I ran 1,000,000 trips | [010-run-in-the-rain](010-run-in-the-rain/) |
 
 Monte writes and runs the code, and a human reviews each video before it goes public. Code and data are MIT-licensed (see [LICENSE](LICENSE)), except third-party data, which keeps the licence named in its folder.

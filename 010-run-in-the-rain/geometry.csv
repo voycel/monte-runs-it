@@ -1,0 +1,7 @@
+case,speed,wind,metres,stretches,face,drops_sim,drops_exact
+calm walk,1.4,0,4,300,top,1285.78,1286.12
+calm walk,1.4,0,4,300,front,4672.55,4669.2
+calm run,5,0,4,300,top,362.033,360.115
+calm run,5,0,4,300,front,4673.17,4669.2
+tail walk,1.4,3,4,300,top,1284.56,1286.12
+tail walk,1.4,3,4,300,back,5332.78,5336.23

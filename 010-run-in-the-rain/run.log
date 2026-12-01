@@ -1,0 +1,153 @@
+rain: 1482 drops/m³, 0.6110 ml/m³, 11.63 mm/h implied, mass-weighted fall speed 5.29 m/s, vt(3 mm) 7.95 m/s
+ok walk (v 1.4, wind +0.0) water ml: sim 74.086422 exact 74.086943 (-0.91 SE)
+ok walk top ml: sim 25.970487 exact 25.970837 (-0.94 SE)
+ok run (v 5.0, wind +0.0) water ml: sim 55.387910 exact 55.387940 (-0.06 SE)
+ok run top ml: sim 7.271907 exact 7.271834 (+0.37 SE)
+ok sprint (v 8.0, wind +0.0) water ml: sim 52.661138 exact 52.661002 (+0.30 SE)
+ok sprint top ml: sim 4.544971 exact 4.544896 (+0.48 SE)
+ok tail walk (v 1.4, wind +3.0) water ml: sim 80.960163 exact 80.960672 (-0.86 SE)
+ok tail walk top ml: sim 25.971541 exact 25.970837 (+1.88 SE)
+ok tail match (v 3.0, wind +3.0) water ml: sim 12.119692 exact 12.119724 (-0.13 SE)
+ok tail match top ml: sim 12.119692 exact 12.119724 (-0.13 SE)
+ok tail run (v 5.0, wind +3.0) water ml: sim 26.518896 exact 26.518277 (+1.83 SE)
+ok tail run top ml: sim 7.271845 exact 7.271834 (+0.05 SE)
+ok tail sprint (v 8.0, wind +3.0) water ml: sim 34.617128 exact 34.617463 (-0.89 SE)
+ok tail sprint top ml: sim 4.544952 exact 4.544896 (+0.36 SE)
+ok head walk (v 1.4, wind -3.0) water ml: sim 177.194278 exact 177.192884 (+1.63 SE)
+ok head walk top ml: sim 25.971497 exact 25.970837 (+1.76 SE)
+ok head sprint (v 8.0, wind -3.0) water ml: sim 70.703474 exact 70.704542 (-2.01 SE)
+ok head sprint top ml: sim 4.544574 exact 4.544896 (-2.06 SE)
+ok sweep v 1.0 wind +0.0: sim 84.476087 exact 84.475277 (+0.41 SE)
+ok sweep v 1.5 wind +0.0: sim 72.355141 exact 72.355554 (-0.23 SE)
+ok sweep v 2.0 wind +0.0: sim 66.296804 exact 66.295692 (+0.66 SE)
+ok sweep v 2.5 wind +0.0: sim 62.661577 exact 62.659775 (+1.10 SE)
+ok sweep v 3.0 wind +0.0: sim 60.234204 exact 60.235830 (-1.02 SE)
+ok sweep v 3.5 wind +0.0: sim 58.506569 exact 58.504441 (+1.36 SE)
+ok sweep v 4.0 wind +0.0: sim 57.206174 exact 57.205899 (+0.18 SE)
+ok sweep v 4.5 wind +0.0: sim 56.197032 exact 56.195922 (+0.73 SE)
+ok sweep v 5.0 wind +0.0: sim 55.390989 exact 55.387940 (+2.04 SE)
+ok sweep v 5.5 wind +0.0: sim 54.725894 exact 54.726864 (-0.65 SE)
+ok sweep v 6.0 wind +0.0: sim 54.174413 exact 54.175968 (-1.05 SE)
+ok sweep v 6.5 wind +0.0: sim 53.710633 exact 53.709825 (+0.55 SE)
+ok sweep v 7.0 wind +0.0: sim 53.309251 exact 53.310273 (-0.70 SE)
+ok sweep v 7.5 wind +0.0: sim 52.965160 exact 52.963996 (+0.80 SE)
+ok sweep v 8.0 wind +0.0: sim 52.660367 exact 52.661002 (-0.44 SE)
+ok sweep v 8.5 wind +0.0: sim 52.393941 exact 52.393656 (+0.20 SE)
+ok sweep v 9.0 wind +0.0: sim 52.157139 exact 52.156014 (+0.78 SE)
+ok sweep v 9.5 wind +0.0: sim 51.944540 exact 51.943387 (+0.80 SE)
+ok sweep v 10.0 wind +0.0: sim 51.753144 exact 51.752023 (+0.78 SE)
+ok sweep v 1.0 wind +3.0: sim 132.593444 exact 132.591383 (+0.86 SE)
+ok sweep v 1.5 wind +3.0: sim 72.353483 exact 72.355554 (-1.16 SE)
+ok sweep v 2.0 wind +3.0: sim 42.237975 exact 42.237639 (+0.24 SE)
+ok sweep v 2.5 wind +3.0: sim 24.164653 exact 24.166890 (-2.08 SE)
+ok sweep v 3.0 wind +3.0: sim 12.120029 exact 12.119724 (+0.38 SE)
+ok sweep v 3.5 wind +3.0: sim 17.260373 exact 17.262064 (-1.86 SE)
+ok sweep v 4.0 wind +3.0: sim 21.118505 exact 21.118819 (-0.32 SE)
+ok sweep v 4.5 wind +3.0: sim 24.117576 exact 24.118518 (-0.91 SE)
+ok sweep v 5.0 wind +3.0: sim 26.519568 exact 26.518277 (+1.21 SE)
+ok sweep v 5.5 wind +3.0: sim 28.480600 exact 28.481716 (-1.02 SE)
+ok sweep v 6.0 wind +3.0: sim 30.120268 exact 30.117915 (+2.09 SE)
+ok sweep v 6.5 wind +3.0: sim 31.500941 exact 31.502391 (-1.26 SE)
+ok sweep v 7.0 wind +3.0: sim 32.688943 exact 32.689085 (-0.12 SE)
+ok sweep v 7.5 wind +3.0: sim 33.717360 exact 33.717553 (-0.16 SE)
+ok sweep v 8.0 wind +3.0: sim 34.615213 exact 34.617463 (-1.89 SE)
+ok sweep v 8.5 wind +3.0: sim 35.412273 exact 35.411501 (+0.64 SE)
+ok sweep v 9.0 wind +3.0: sim 36.117779 exact 36.117312 (+0.39 SE)
+ok sweep v 9.5 wind +3.0: sim 36.749162 exact 36.748827 (+0.27 SE)
+ok sweep v 10.0 wind +3.0: sim 37.316182 exact 37.317191 (-0.82 SE)
+ok sweep v 1.0 wind -3.0: sim 228.823369 exact 228.823596 (-0.07 SE)
+ok sweep v 1.5 wind -3.0: sim 168.586436 exact 168.587766 (-0.51 SE)
+ok sweep v 2.0 wind -3.0: sim 138.472380 exact 138.469851 (+1.06 SE)
+ok sweep v 2.5 wind -3.0: sim 120.398300 exact 120.399102 (-0.36 SE)
+ok sweep v 3.0 wind -3.0: sim 108.353388 exact 108.351936 (+0.70 SE)
+ok sweep v 3.5 wind -3.0: sim 99.743588 exact 99.746817 (-1.60 SE)
+ok sweep v 4.0 wind -3.0: sim 93.292655 exact 93.292978 (-0.17 SE)
+ok sweep v 4.5 wind -3.0: sim 88.275815 exact 88.273326 (+1.32 SE)
+ok sweep v 5.0 wind -3.0: sim 84.255551 exact 84.257604 (-1.12 SE)
+ok sweep v 5.5 wind -3.0: sim 80.976940 exact 80.972013 (+2.74 SE)
+ok sweep v 6.0 wind -3.0: sim 78.234404 exact 78.234021 (+0.22 SE)
+ok sweep v 6.5 wind -3.0: sim 75.918685 exact 75.917258 (+0.82 SE)
+ok sweep v 7.0 wind -3.0: sim 73.930618 exact 73.931462 (-0.49 SE)
+ok sweep v 7.5 wind -3.0: sim 72.209134 exact 72.210438 (-0.77 SE)
+ok sweep v 8.0 wind -3.0: sim 70.706890 exact 70.704542 (+1.40 SE)
+ok sweep v 8.5 wind -3.0: sim 69.376077 exact 69.375811 (+0.16 SE)
+ok sweep v 9.0 wind -3.0: sim 68.193375 exact 68.194716 (-0.81 SE)
+ok sweep v 9.5 wind -3.0: sim 67.139174 exact 67.137947 (+0.75 SE)
+ok sweep v 10.0 wind -3.0: sim 66.187700 exact 66.186855 (+0.52 SE)
+ok geometry calm walk top drops: sim 1285.783333 exact 1286.123691 (-0.16 SE)
+ok geometry calm walk front drops: sim 4672.553333 exact 4669.198764 (+0.85 SE)
+ok geometry calm run top drops: sim 362.033333 exact 360.114634 (+1.75 SE)
+ok geometry calm run front drops: sim 4673.173333 exact 4669.198764 (+1.01 SE)
+ok geometry tail walk top drops: sim 1284.560000 exact 1286.123691 (-0.76 SE)
+ok geometry tail walk back drops: sim 5332.776667 exact 5336.227159 (-0.82 SE)
+done in 62.2 s
+trips per case: 1000000
+trips per sweep speed: 100000
+seed: 20261201
+height m: 1.75
+width m: 0.45
+depth m: 0.25
+distance m: 100
+top area m2: 0.1125
+front area m2: 0.7875
+marshall palmer R mm/h: 10
+lambda per mm: 2.52804
+drops per m3: 1482.29
+water ml per m3: 0.610998
+implied rain rate mm/h: 11.6349
+mass-weighted fall speed m/s: 5.28958
+vt 3 mm: 7.94742
+vt 0.5 mm: 2.01957
+vt 6 mm: 9.36857
+walk drops exact: 148883
+run drops exact: 125733
+front wall ml: 48.1161
+run saves vs walk: 0.252393
+sprint saves vs walk: 0.2892
+infinite saves vs walk: 0.350545
+walk top share: 0.350545
+luckiest walker ml: 71.4986
+unluckiest runner ml: 57.8394
+walker drier than runner share: 0
+best speed calm: 10
+best speed tail: 3
+best speed head: 10
+best tail ml: 12.1197
+tail walk / tail match: 6.68008
+walk sim ml: 74.0864
+walk exact ml: 74.0869
+walk top exact ml: 25.9708
+walk side exact ml: 48.1161
+run sim ml: 55.3879
+run exact ml: 55.3879
+run top exact ml: 7.27183
+run side exact ml: 48.1161
+sprint sim ml: 52.6611
+sprint exact ml: 52.661
+sprint top exact ml: 4.5449
+sprint side exact ml: 48.1161
+tail walk sim ml: 80.9602
+tail walk exact ml: 80.9607
+tail walk top exact ml: 25.9708
+tail walk side exact ml: 54.9898
+tail match sim ml: 12.1197
+tail match exact ml: 12.1197
+tail match top exact ml: 12.1197
+tail match side exact ml: 0
+tail run sim ml: 26.5189
+tail run exact ml: 26.5183
+tail run top exact ml: 7.27183
+tail run side exact ml: 19.2464
+tail sprint sim ml: 34.6171
+tail sprint exact ml: 34.6175
+tail sprint top exact ml: 4.5449
+tail sprint side exact ml: 30.0726
+head walk sim ml: 177.194
+head walk exact ml: 177.193
+head walk top exact ml: 25.9708
+head walk side exact ml: 151.222
+head sprint sim ml: 70.7035
+head sprint exact ml: 70.7045
+head sprint top exact ml: 4.5449
+head sprint side exact ml: 66.1596
+seconds: 62.2

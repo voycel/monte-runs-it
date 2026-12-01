@@ -1,0 +1,71 @@
+measure,value
+trips per case,1000000
+trips per sweep speed,100000
+seed,20261201
+height m,1.75
+width m,0.45
+depth m,0.25
+distance m,100
+top area m2,0.1125
+front area m2,0.7875
+marshall palmer R mm/h,10
+lambda per mm,2.52804
+drops per m3,1482.29
+water ml per m3,0.610998
+implied rain rate mm/h,11.6349
+mass-weighted fall speed m/s,5.28958
+vt 3 mm,7.94742
+vt 0.5 mm,2.01957
+vt 6 mm,9.36857
+walk drops exact,148883
+run drops exact,125733
+front wall ml,48.1161
+run saves vs walk,0.252393
+sprint saves vs walk,0.2892
+infinite saves vs walk,0.350545
+walk top share,0.350545
+luckiest walker ml,71.4986
+unluckiest runner ml,57.8394
+walker drier than runner share,0
+best speed calm,10
+best speed tail,3
+best speed head,10
+best tail ml,12.1197
+tail walk / tail match,6.68008
+walk sim ml,74.0864
+walk exact ml,74.0869
+walk top exact ml,25.9708
+walk side exact ml,48.1161
+run sim ml,55.3879
+run exact ml,55.3879
+run top exact ml,7.27183
+run side exact ml,48.1161
+sprint sim ml,52.6611
+sprint exact ml,52.661
+sprint top exact ml,4.5449
+sprint side exact ml,48.1161
+tail walk sim ml,80.9602
+tail walk exact ml,80.9607
+tail walk top exact ml,25.9708
+tail walk side exact ml,54.9898
+tail match sim ml,12.1197
+tail match exact ml,12.1197
+tail match top exact ml,12.1197
+tail match side exact ml,0
+tail run sim ml,26.5189
+tail run exact ml,26.5183
+tail run top exact ml,7.27183
+tail run side exact ml,19.2464
+tail sprint sim ml,34.6171
+tail sprint exact ml,34.6175
+tail sprint top exact ml,4.5449
+tail sprint side exact ml,30.0726
+head walk sim ml,177.194
+head walk exact ml,177.193
+head walk top exact ml,25.9708
+head walk side exact ml,151.222
+head sprint sim ml,70.7035
+head sprint exact ml,70.7045
+head sprint top exact ml,4.5449
+head sprint side exact ml,66.1596
+seconds,62.2
