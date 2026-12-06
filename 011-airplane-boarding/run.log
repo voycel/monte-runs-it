@@ -1,0 +1,63 @@
+ok equivalence_check: 240 flights bit-identical between pure-Python and C99 kernel
+ok back_to_front         : mean 1319.80s (22.00m) sd 60.29s se 0.0603s [p5=1222 med=1319 p95=1420] shuf=70.0 half_z=-0.09 (1.15s)
+ok front_to_back         : mean 1589.43s (26.49m) sd 68.41s se 0.0684s [p5=1478 med=1589 p95=1703] shuf=70.0 half_z=-0.13 (1.13s)
+ok pure_random           : mean  902.82s (15.05m) sd 48.04s se 0.0480s [p5=826 med=902 p95=984] shuf=70.0 half_z=-0.38 (1.42s)
+ok wilma                 : mean  782.73s (13.05m) sd 39.34s se 0.0393s [p5=719 med=782 p95=849] shuf= 0.0 half_z=-0.00 (1.31s)
+ok steffen_modified      : mean  746.53s (12.44m) sd 34.95s se 0.0350s [p5=690 med=746 p95=805] shuf= 0.0 half_z=+0.70 (1.21s)
+ok steffen_perfect       : mean  370.67s ( 6.18m) sd  6.37s se 0.0064s [p5=360 med=371 p95=381] shuf= 0.0 half_z=+0.63 (0.47s)
+ok rw_back_to_front      : mean 1305.81s (21.76m) sd 71.68s se 0.0717s [p5=1188 med=1306 p95=1424] shuf=50.0 half_z=+0.03 (1.37s)
+ok rw_front_to_back      : mean 1552.72s (25.88m) sd 81.20s se 0.0812s [p5=1420 med=1553 p95=1687] shuf=50.0 half_z=+0.99 (1.39s)
+ok rw_pure_random        : mean  983.39s (16.39m) sd 57.23s se 0.0572s [p5=892 med=982 p95=1080] shuf=50.2 half_z=+2.20 (1.47s)
+ok rw_wilma              : mean  920.42s (15.34m) sd 54.46s se 0.0545s [p5=833 med=919 p95=1012] shuf=15.8 half_z=-0.67 (1.45s)
+ok rw_steffen_modified   : mean  905.64s (15.09m) sd 52.86s se 0.0529s [p5=821 med=904 p95=995] shuf=17.2 half_z=+1.37 (1.42s)
+ok rw_steffen_perfect    : mean  674.44s (11.24m) sd 48.52s se 0.0485s [p5=598 med=673 p95=757] shuf=15.8 half_z=-2.10 (1.17s)
+ok nobag_back_to_front   : mean  355.22s ( 5.92m) sd 19.42s se 0.0194s [p5=324 med=355 p95=388] shuf=70.0 half_z=+0.46 (0.39s)
+ok nobag_pure_random     : mean  320.47s ( 5.34m) sd 16.11s se 0.0161s [p5=295 med=320 p95=348] shuf=70.0 half_z=-1.03 (0.64s)
+ok nobag_wilma           : mean  204.57s ( 3.41m) sd  3.13s se 0.0031s [p5=199 med=205 p95=209] shuf= 0.0 half_z=+1.50 (0.39s)
+ok nobag_steffen_perfect : mean  195.00s ( 3.25m) sd  0.00s se 0.0000s [p5=195 med=195 p95=195] shuf= 0.0 half_z=+0.00 (0.11s)
+ok analytical_shuffles_back_to_front: sim 70.0018 exact 70.0000 (+0.34 SE)
+ok analytical_shuffle_sec_back_to_front: sim 359.9968 exact 360.0000 (-0.11 SE)
+ok analytical_shuffles_front_to_back: sim 70.0009 exact 70.0000 (+0.17 SE)
+ok analytical_shuffle_sec_front_to_back: sim 359.9925 exact 360.0000 (-0.25 SE)
+ok analytical_shuffles_pure_random: sim 70.0071 exact 70.0000 (+1.33 SE)
+ok analytical_shuffle_sec_pure_random: sim 360.0327 exact 360.0000 (+1.10 SE)
+ok analytical_shuffles_nobag_back_to_front: sim 70.0094 exact 70.0000 (+1.77 SE)
+ok analytical_shuffle_sec_nobag_back_to_front: sim 360.0504 exact 360.0000 (+1.70 SE)
+ok analytical_shuffles_nobag_pure_random: sim 69.9929 exact 70.0000 (-1.33 SE)
+ok analytical_shuffle_sec_nobag_pure_random: sim 359.9778 exact 360.0000 (-0.75 SE)
+ok analytical_zero_shuffles: solo wilma, steffen_modified, steffen_perfect = 0.0000 exact
+ok analytical_stow_sec_back_to_front: sim 2084.7681 exact 2084.6250 (+1.79 SE)
+ok analytical_stow_sec_pure_random: sim 2084.5541 exact 2084.6250 (-0.89 SE)
+ok analytical_stow_sec_wilma: sim 2084.5445 exact 2084.6250 (-1.01 SE)
+ok analytical_stow_sec_steffen_modified: sim 2084.7747 exact 2084.6250 (+1.87 SE)
+ok analytical_stow_sec_steffen_perfect: sim 2084.5575 exact 2084.6250 (-0.84 SE)
+ok analytical_nobag_steffen_perfect: exact deterministic 195.0000 s (sd = 0.0)
+ok pair back_to_front vs pure_random: diff=-416.98s (-31.59%, 1.46x) z=-5409.0 SE
+ok pair front_to_back vs back_to_front: diff=-269.63s (-16.96%, 1.20x) z=-2956.9 SE
+ok pair pure_random vs wilma: diff=-120.09s (-13.30%, 1.15x) z=-1934.1 SE
+ok pair wilma vs steffen_modified: diff=-36.20s (-4.63%, 1.05x) z=-688.0 SE
+ok pair steffen_modified vs steffen_perfect: diff=-375.86s (-50.35%, 2.01x) z=-10579.8 SE
+ok pair back_to_front vs steffen_perfect: diff=-949.13s (-71.91%, 3.56x) z=-15655.6 SE
+ok pair steffen_perfect vs rw_steffen_perfect: diff=+303.77s (+81.95%, 0.55x) z=+6207.5 SE
+ok pair wilma vs rw_wilma: diff=+137.69s (+17.59%, 0.85x) z=+2049.4 SE
+ok pair steffen_modified vs rw_steffen_modified: diff=+159.12s (+21.31%, 0.82x) z=+2510.9 SE
+ok pair pure_random vs rw_pure_random: diff=+80.57s (+8.92%, 0.92x) z=+1078.3 SE
+ok pair back_to_front vs rw_back_to_front: diff=-13.99s (-1.06%, 1.01x) z=-149.3 SE
+ok pair rw_back_to_front vs rw_pure_random: diff=-322.42s (-24.69%, 1.33x) z=-3515.1 SE
+ok pair rw_pure_random vs rw_wilma: diff=-62.97s (-6.40%, 1.07x) z=-797.1 SE
+ok pair rw_wilma vs rw_steffen_modified: diff=-14.77s (-1.61%, 1.02x) z=-194.7 SE
+ok pair back_to_front vs nobag_back_to_front: diff=-964.58s (-73.09%, 3.72x) z=-15228.5 SE
+ok pair pure_random vs nobag_pure_random: diff=-582.35s (-64.50%, 2.82x) z=-11493.1 SE
+ok pair wilma vs nobag_wilma: diff=-578.16s (-73.86%, 3.83x) z=-14650.1 SE
+ok pair steffen_perfect vs nobag_steffen_perfect: diff=-175.67s (-47.39%, 1.90x) z=-27577.6 SE
+ok pair steffen_perfect vs nobag_back_to_front: diff=-15.45s (-4.17%, 1.04x) z=-756.1 SE
+ok winrate random_beats_btf_baseline: 1,000,000 / 1,000,000 (100.000%)
+ok winrate random_beats_btf_realworld: 999,740 / 1,000,000 (99.974%)
+ok winrate wilma_beats_random_baseline: 974,195 / 1,000,000 (97.419%)
+ok winrate wilma_beats_random_realworld: 786,150 / 1,000,000 (78.615%)
+ok winrate steffen_beats_btf_baseline: 1,000,000 / 1,000,000 (100.000%)
+ok trace back_to_front         : seed=920261385 ticks=1320s (1M mean=1319.8s) frames=661
+ok trace pure_random           : seed=920461235 ticks=903s (1M mean=902.8s) frames=453
+ok trace wilma                 : seed=920561479 ticks=783s (1M mean=782.7s) frames=393
+ok trace steffen_perfect       : seed=920761218 ticks=371s (1M mean=370.7s) frames=187
+ok trace steffen_with_families : seed=920811307 ticks=675s (1M mean=674.4s) frames=339

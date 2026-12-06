@@ -1,0 +1,9 @@
+Monte Runs It — Episode 012: Monopoly Real Math & The Forbidden House Rule
+Date: 2026-12-04
+Python: 3.14.7 (arm64, 36 threads C99 kernel)
+Seed: 20261205
+Runs: 1,000,000 per experiment x 11 full-economy scenarios + 2 x 100,000,000-roll heatmaps
+Total simulated games: 13,000,000
+Equivalence checks (pure-Python vs C99): 260 passed (0 difference)
+Markov 40-tile analytical verification: short max |z|=2.95 SE, long max |z|=2.04 SE
+Elapsed: 14.72 s

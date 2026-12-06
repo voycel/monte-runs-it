@@ -1,0 +1,7 @@
+Monte Runs It — Episode 011: Airplane Boarding
+Date: 2026-12-04
+Python: 3.15.1 (arm64, 36 threads C99 kernel)
+Seed: 20261204
+Flights: 1,000,000 per scenario x 16 scenarios = 16,000,000 total flights
+Equivalence checks (pure-Python vs C99): 240 passed (0 tick difference)
+Elapsed: 29.94 s (534,331 flights/sec)

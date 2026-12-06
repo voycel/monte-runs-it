@@ -1,0 +1,7 @@
+group_size,friends_added,label,mean_packs_each,median_packs_each,p90_packs_each,mean_cost_each_usd,median_cost_each_usd,savings_vs_solo_pct
+1,0,Solo (Just You),3533.3,3294.0,5235.0,15864.6,14790.06,0.0
+2,1,You + 1 Friend,2696.9,2572.5,3716.5,12109.15,11550.53,23.7
+6,5,You + 5 Friends,1925.5,1875.2,2404.8,8645.46,8419.5,45.5
+20,19,20-Person Card Club,1511.7,1490.4,1746.2,6787.58,6691.9,57.2
+50,49,50-Person League,1352.1,1340.7,1497.7,6071.12,6019.92,61.7
+999999,999998,Infinite Friends (Math Floor),1132.1,1132.1,1132.1,5083.02,5083.02,68.0

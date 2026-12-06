@@ -1,0 +1,10 @@
+key,label,count,group,rate_per_pack,specific_card_odds_1_in,avg_single_usd,tier_singles_total_usd,mean_packs,median_packs,mean_usd
+common,Common,88,A_common,4.0,22.0,0.05,4.4,109.8,105.0,492.82
+uncommon,Uncommon,61,B_uncommon,3.0,20.3,0.1,6.1,94.3,90.0,423.36
+rare,Holo Rare,16,E_slot10,0.7632,21.0,0.25,4.0,70.9,66.0,318.21
+double_rare,Double Rare (ex),18,E_slot10,0.1694,106.3,1.25,22.5,371.5,348.0,1667.96
+ace_spec,ACE SPEC Rare,8,C_slot8,0.0503,159.0,1.5,12.0,432.1,396.0,1940.31
+illustration_rare,Illustration Rare,23,D_slot9,0.0767,299.9,4.5,103.5,1120.2,1054.0,5029.78
+ultra_rare,Ultra Rare (Full Art),21,E_slot10,0.0674,311.6,2.2,46.2,1135.5,1068.0,5098.57
+sir,Special Illustration Rare,11,D_slot9,0.0115,956.5,42.0,462.0,2887.9,2672.0,12966.85
+hyper_rare,Hyper Rare (Gold),6,D_slot9,0.0053,1132.1,15.0,90.0,2774.3,2508.0,12456.46

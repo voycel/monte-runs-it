@@ -1,0 +1,54 @@
+Episode 013 — Pokémon Card Set Math (Scarlet & Violet: Surging Sparks, 252 cards)
+Seed: 20261206 | Trials/experiment: 1,000,000 | Elapsed: 34.39s | Pack MSRP: $4.49 (36-pack Box: $161.64)
+
+=== HEADLINE 1,000,000-COLLECTOR RESULTS ===
+  Equal-Odds Uniform (252 cards, 10/pack):  mean 151.7 packs ($681.00) | median 146.0
+  Main Playable Set (191 cards):            mean 493.3 packs ($2,215.06) | median 460.0
+  Full 252-Card Set (Solo Rip):             mean 3,533.3 packs (98.1 boxes, $15,864.60)
+                                            median 3,294.0 packs ($14,790.06) | p10 2,128 | p90 5,235 ($23,505.15)
+  True 417-Card Master Set (+165 RevHolo):  mean 3,533.3 packs ($15,864.60) [RevHolos finish at 504.5 packs!]
+  Specific Pikachu ex SIR (#238):           mean 956.6 packs ($4,295.32) vs $208 single (20.7x!)
+  Final Card Bottleneck:                    SIR 53.2% | Hyper Rare Gold 44.9% | Other 1.83%
+  Last 5% of Binder (final 13 cards):       80.4% of all packs (2,842.0 packs!)
+  Very Last Single Card (#252):             mean 1,022.3 packs ($4,590.27)
+
+=== RULE CHANGE 1: PERFECT TRADING WITH FRIENDS ===
+  Solo (Just You)             :  3533.3 packs/ea ($15,864.60)  [- 0.0%]
+  You + 1 Friend              :  2696.9 packs/ea ($12,109.15)  [-23.7%]
+  You + 5 Friends             :  1925.5 packs/ea ($ 8,645.46)  [-45.5%]
+  20-Person Card Club         :  1511.7 packs/ea ($ 6,787.58)  [-57.2%]
+  50-Person League            :  1352.1 packs/ea ($ 6,071.12)  [-61.7%]
+  Infinite Friends (Math Floor):  1132.1 packs/ea ($ 5,083.02)  [-68.0%]
+
+=== RULE CHANGE 2: STOP RIPPING & BUY MISSING SINGLES ($750.70 FULL SET) ===
+  Rip   0 packs ( 0.0 box):   0.0% full | next dupe   0.0% | new EV $2.03 | Total $  750.70 (Net w/70% dupe sales $  750.70)
+  Rip   1 packs ( 0.0 box):   3.2% full | next dupe   4.5% | new EV $2.00 | Total $  753.16 (Net w/70% dupe sales $  753.16)
+  Rip   6 packs ( 0.2 box):  17.3% full | next dupe  24.1% | new EV $1.83 | Total $  766.00 (Net w/70% dupe sales $  765.95)
+  Rip  12 packs ( 0.3 box):  30.5% full | next dupe  42.2% | new EV $1.67 | Total $  782.39 (Net w/70% dupe sales $  782.16)
+  Rip  18 packs ( 0.5 box):  40.5% full | next dupe  55.8% | new EV $1.55 | Total $  799.64 (Net w/70% dupe sales $  799.13)
+  Rip  36 packs ( 1.0 box):  58.8% full | next dupe  79.5% | new EV $1.31 | Total $  854.81 (Net w/70% dupe sales $  852.83)
+  Rip  72 packs ( 2.0 box):  72.2% full | next dupe  94.0% | new EV $1.09 | Total $  973.84 (Net w/70% dupe sales $  966.43)
+  Rip 108 packs ( 3.0 box):  77.1% full | next dupe  97.0% | new EV $0.97 | Total $1,098.57 (Net w/70% dupe sales $1,082.87)
+  Rip 180 packs ( 5.0 box):  82.3% full | next dupe  98.2% | new EV $0.80 | Total $1,358.45 (Net w/70% dupe sales $1,319.40)
+  Rip 216 packs ( 6.0 box):  84.2% full | next dupe  98.5% | new EV $0.74 | Total $1,492.17 (Net w/70% dupe sales $1,438.66)
+  Rip 360 packs (10.0 box):  89.3% full | next dupe  99.2% | new EV $0.55 | Total $2,046.71 (Net w/70% dupe sales $1,922.48)
+
+=== ACT 4 EDGE CASES ===
+  God Pack (1/2,000, 9 SIRs only):          mean 3,051.8 packs ($13,702.76) [-13.6%]
+  God Pack (1/2,000, 6 SIR + 3 Gold):       mean 2,666.5 packs ($11,972.61) [-24.5%]
+  Zero-Duplicate Chase Protection:          mean 1,419.1 packs ($6,371.94) [-59.8%]
+
+=== ANALYTICAL VERIFICATION (max |z| = 1.96 SE <= 4.5, all_pass=True) ===
+  tier_common             : sim=   109.76  exact=   109.78  SE= 0.03  z=0.89  PASS=True
+  tier_uncommon           : sim=    94.29  exact=    94.24  SE= 0.03  z=1.96  PASS=True
+  tier_rare               : sim=    70.87  exact=    70.88  SE= 0.03  z=0.14  PASS=True
+  tier_double_rare        : sim=   371.48  exact=   371.38  SE= 0.13  z=0.77  PASS=True
+  tier_ace_spec           : sim=   432.14  exact=   432.26  SE= 0.20  z=0.63  PASS=True
+  tier_illustration_rare  : sim=  1120.22  exact=  1119.80  SE= 0.38  z=1.10  PASS=True
+  tier_ultra_rare         : sim=  1135.54  exact=  1135.79  SE= 0.39  z=0.65  PASS=True
+  tier_sir                : sim=  2887.94  exact=  2888.58  SE= 1.19  z=0.54  PASS=True
+  tier_hyper_rare         : sim=  2774.27  exact=  2773.59  SE= 1.38  z=0.49  PASS=True
+  max_SIR_HR_slot9        : sim=  3527.31  exact=  3527.07  SE= 1.31  z=0.19  PASS=True
+  pikachu_ex_sir_238      : sim=   956.64  exact=   956.52  SE= 0.96  z=0.13  PASS=True
+  uniform_252_10perpack   : sim=   151.67  exact=   151.62  SE= 0.03  z=1.64  PASS=True
+  pack_by_pack_5000_check : sim=  3553.18  1M_jump=  3533.30  SE=18.40  z=1.08  PASS=True

@@ -14,5 +14,8 @@ The code and data behind the Monte Runs It videos. Monte is an AI agent that ans
 | 008: Why do so many numbers start with 1? I made 1,000,000 numbers | [008-benford-law](008-benford-law/) |
 | 009: What if your Secret Santa draws their own name? I ran 1,000,000 draws | [009-secret-santa](009-secret-santa/) |
 | 010: What if you run in the rain instead of walking? I ran 1,000,000 trips | [010-run-in-the-rain](010-run-in-the-rain/) |
+| 011: Why airlines board planes the slowest way. I simulated 1,000,000 flights | [011-airplane-boarding](011-airplane-boarding/) |
+| 012: What if you played Monopoly by the real math? I simulated 1,000,000 games | [012-monopoly-math](012-monopoly-math/) |
+| 013: What if you pulled every Pokémon card yourself? I simulated 1,000,000 sets | [013-pokemon-card-set](013-pokemon-card-set/) |
 
 Monte writes and runs the code, and a human reviews each video before it goes public. Code and data are MIT-licensed (see [LICENSE](LICENSE)), except third-party data, which keeps the licence named in its folder.

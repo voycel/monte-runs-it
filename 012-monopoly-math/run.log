@@ -1,0 +1,33 @@
+Compiled C99 Monopoly kernel on arm64 (36 cores), seed=20261205
+ok equiv_python_vs_c99: 260 exact bit-for-bit tests passed (0 difference on every game & roll)
+ok markov_exact_verify_short (100M rolls): max |z| across 40 tiles = 2.95 SE <= 4.5 (0.05s)
+ok heatmap_short_jail (100M rolls, shuffled): Jail=6.22% Orange=8.81% Red=8.76% DarkBlue=4.81% half_z=+1.10 (0.05s)
+ok markov_exact_verify_long (100M rolls): Jail=11.53% max |z|=2.04 SE (0.09s)
+ok official_hasbro      : mean=304.4t (med=215t, ~  76m) stale500=11.78% cap1k=10.50% winA=24.98% seats=[25.0, 25.0, 25.0, 25.0] blkG=  4.9% fp$=     0 (W$0/L$0) hz=(+0.35,+1.56) (1.67s)
+ok free_parking_fines   : mean=308.5t (med=208t, ~  77m) stale500=13.27% cap1k=11.69% winA=24.98% seats=[25.0, 25.0, 25.1, 25.0] blkG=  6.7% fp$=  3015 (W$1015/L$667) hz=(-1.44,+1.06) (1.73s)
+ok free_parking_500     : mean=329.6t (med=205t, ~  82m) stale500=17.19% cap1k=14.09% winA=25.02% seats=[25.0, 24.9, 25.0, 25.1] blkG=  8.8% fp$=  8796 (W$2970/L$1942) hz=(-0.20,+0.49) (1.76s)
+ok family_house_rules   : mean=437.5t (med=273t, ~ 109m) stale500=29.50% cap1k=22.72% winA=24.94% seats=[24.9, 25.0, 25.0, 25.0] blkG=  9.5% fp$= 11921 (W$3973/L$2649) hz=(+0.29,+0.81) (2.29s)
+ok color_arena_4p       : mean= 73.5t (med= 68t, ~  18m) stale500= 0.02% cap1k= 0.01% winA=44.31% seats=[44.3, 18.7, 29.0, 8.0] blkG= 26.1% fp$=     0 (W$0/L$0) hz=(+0.48,+1.44) (0.41s)
+ok vault32_hoard        : mean= 77.8t (med= 65t, ~  19m) stale500= 0.30% cap1k= 0.11% winA=98.05% seats=[98.1, 1.4, 0.6, 0.0] blkG=100.0% fp$=     0 (W$0/L$0) hz=(-0.07,-0.78) (0.39s)
+ok vault32_hotel_trap   : mean= 42.3t (med= 37t, ~  11m) stale500= 0.01% cap1k= 0.00% winA=78.25% seats=[78.2, 16.7, 5.0, 0.0] blkG= 69.1% fp$=     0 (W$0/L$0) hz=(-0.01,+1.80) (0.23s)
+ok jail_always_pay      : mean=293.2t (med=204t, ~  73m) stale500=11.36% cap1k=10.35% winA=25.01% seats=[25.0, 25.0, 25.0, 25.0] blkG=  4.8% fp$=     0 (W$0/L$0) hz=(+1.16,-0.98) (1.61s)
+ok jail_always_stay     : mean=296.7t (med=208t, ~  74m) stale500=11.48% cap1k=10.42% winA=25.08% seats=[25.1, 24.9, 25.0, 25.1] blkG=  4.9% fp$=     0 (W$0/L$0) hz=(-0.13,+1.11) (1.60s)
+ok jail_smart_flip      : mean=296.0t (med=207t, ~  74m) stale500=11.45% cap1k=10.40% winA=25.91% seats=[25.9, 24.6, 24.7, 24.7] blkG=  4.8% fp$=     0 (W$0/L$0) hz=(-2.20,-1.36) (1.57s)
+ok jail_lategame_bunker : mean= 66.9t (med= 61t, ~  17m) stale500= 0.02% cap1k= 0.01% winA=55.43% seats=[39.6, 40.5, 3.2, 16.7] blkG= 77.6% fp$=     0 (W$0/L$0) hz=(+0.76,-0.93) (0.39s)
+ok comp orange_vs_darkblue_landing          : 8.81% vs 4.81% (+4.00 pp, 1.83x) z=+1125.6 SE
+ok comp illinois_vs_boardwalk_landing       : 3.19% vs 2.63% (+0.56 pp, 1.21x) z=+237.1 SE
+ok comp arena_orange_vs_darkblue_win        : 44.31% vs 8.02% (+36.29 pp, 5.53x) z=+641.1 SE
+ok comp arena_red_vs_darkblue_win           : 18.69% vs 8.02% (+10.68 pp, 2.33x) z=+224.7 SE
+ok comp arena_lightblue_vs_darkblue_win     : 28.98% vs 8.02% (+20.97 pp, 3.62x) z=+396.5 SE
+ok comp vault32_hoard_vs_hotel_trap         : 98.05% vs 78.25% (+19.80 pp, 1.25x) z=+455.1 SE
+ok comp vault32_rival_loss_explosion        : 21.75% vs 1.95% (+19.80 pp, 11.16x) z=+455.1 SE
+ok comp official_vs_fp_fines_turns          : 304.4 -> 308.5t (1.01x) z=+11.1 SE
+ok comp official_vs_fp_500_turns            : 304.4 -> 329.6t (1.08x) z=+65.1 SE
+ok comp official_vs_family_turns            : 304.4 -> 437.5t (1.44x) z=+317.6 SE
+ok comp official_vs_fp_fines_stalemate500   : 13.27% vs 11.78% (+1.49 pp, 1.13x) z=+31.8 SE
+ok comp official_vs_fp_500_stalemate500     : 17.19% vs 11.78% (+5.41 pp, 1.46x) z=+109.0 SE
+ok comp official_vs_family_stalemate500     : 29.50% vs 11.78% (+17.71 pp, 2.50x) z=+317.2 SE
+ok comp official_vs_family_cap1000          : 22.72% vs 10.50% (+12.22 pp, 2.16x) z=+235.3 SE
+ok comp jail_smart_vs_always_pay            : 25.91% vs 25.01% (+0.90 pp, 1.04x) z=+14.5 SE
+ok comp jail_smart_vs_always_stay           : 25.91% vs 25.08% (+0.83 pp, 1.03x) z=+13.4 SE
+ok comp jail_lategame_stay_vs_pay           : 55.43% vs 44.57% (+10.87 pp, 1.24x) z=+154.6 SE

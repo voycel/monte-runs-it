@@ -1,0 +1,2174 @@
+{
+  "episode": "012-monopoly-math",
+  "seed": 20261205,
+  "games_per_scenario": 1000000,
+  "total_scenarios_4p": 11,
+  "total_simulated_games": 13000000,
+  "heatmap_rolls_per_mode": 100000000,
+  "elapsed_sec": 14.72,
+  "board_rules": {
+    "tiles": 40,
+    "chance_cards": 16,
+    "community_chest_cards": 16,
+    "starting_cash": 1500,
+    "bank_houses": 32,
+    "bank_hotels": 12,
+    "income_tax": 200,
+    "luxury_tax": 100,
+    "buy_safety_reserve": 400,
+    "build_safety_reserve": 300,
+    "stalemate_threshold_turns": 500,
+    "hard_cap_turns": 1000,
+    "est_sec_per_player_turn": 15
+  },
+  "verification": {
+    "python_vs_c99_equiv_tests": 260,
+    "markov_short_max_z_se": 2.953,
+    "markov_long_max_z_se": 2.041,
+    "heatmap_short_split_half_z": 1.1,
+    "all_pairwise_min_abs_z": 11.1
+  },
+  "heatmap": {
+    "tile_pct": [
+      3.0968,
+      2.1312,
+      1.8812,
+      2.1623,
+      2.3288,
+      2.9621,
+      2.2595,
+      0.8673,
+      2.32,
+      2.301,
+      6.2188,
+      2.7013,
+      2.6011,
+      2.3708,
+      2.4667,
+      2.9182,
+      2.7924,
+      2.5986,
+      2.9364,
+      3.0832,
+      2.8845,
+      2.8371,
+      1.0498,
+      2.7369,
+      3.1892,
+      3.0626,
+      2.7065,
+      2.6811,
+      2.8106,
+      2.5845,
+      0.0,
+      2.6766,
+      2.6269,
+      2.3676,
+      2.4998,
+      2.4318,
+      0.8647,
+      2.1878,
+      2.1788,
+      2.6259
+    ],
+    "tile_pct_long_jail": [
+      2.9194,
+      2.0127,
+      1.7758,
+      2.0406,
+      2.1961,
+      2.8037,
+      2.1327,
+      0.8156,
+      2.19,
+      2.173,
+      11.5255,
+      2.5597,
+      2.6155,
+      2.1751,
+      2.4223,
+      2.6369,
+      2.6807,
+      2.2963,
+      2.8203,
+      2.8121,
+      2.8262,
+      2.6125,
+      1.0477,
+      2.5664,
+      2.9961,
+      2.891,
+      2.5392,
+      2.5206,
+      2.6546,
+      2.4378,
+      0.0,
+      2.5273,
+      2.4788,
+      2.2296,
+      2.3579,
+      2.29,
+      0.819,
+      2.061,
+      2.0551,
+      2.4852
+    ],
+    "tiles": [
+      {
+        "id": 0,
+        "name": "GO",
+        "group": "special",
+        "price": 0,
+        "house_cost": 0,
+        "short_jail_pct": 3.0968,
+        "long_jail_pct": 2.9194,
+        "markov_short_pct": 3.0961,
+        "markov_long_pct": 2.9183
+      },
+      {
+        "id": 1,
+        "name": "Mediterranean Avenue",
+        "group": "brown",
+        "price": 60,
+        "house_cost": 50,
+        "short_jail_pct": 2.1312,
+        "long_jail_pct": 2.0127,
+        "markov_short_pct": 2.1314,
+        "markov_long_pct": 2.01
+      },
+      {
+        "id": 2,
+        "name": "Community Chest",
+        "group": "special",
+        "price": 0,
+        "house_cost": 0,
+        "short_jail_pct": 1.8812,
+        "long_jail_pct": 1.7758,
+        "markov_short_pct": 1.8849,
+        "markov_long_pct": 1.7775
+      },
+      {
+        "id": 3,
+        "name": "Baltic Avenue",
+        "group": "brown",
+        "price": 60,
+        "house_cost": 50,
+        "short_jail_pct": 2.1623,
+        "long_jail_pct": 2.0406,
+        "markov_short_pct": 2.1624,
+        "markov_long_pct": 2.0398
+      },
+      {
+        "id": 4,
+        "name": "Income Tax",
+        "group": "special",
+        "price": 0,
+        "house_cost": 0,
+        "short_jail_pct": 2.3288,
+        "long_jail_pct": 2.1961,
+        "markov_short_pct": 2.3285,
+        "markov_long_pct": 2.1966
+      },
+      {
+        "id": 5,
+        "name": "Reading Railroad",
+        "group": "railroad",
+        "price": 200,
+        "house_cost": 0,
+        "short_jail_pct": 2.9621,
+        "long_jail_pct": 2.8037,
+        "markov_short_pct": 2.9631,
+        "markov_long_pct": 2.805
+      },
+      {
+        "id": 6,
+        "name": "Oriental Avenue",
+        "group": "lightblue",
+        "price": 100,
+        "house_cost": 50,
+        "short_jail_pct": 2.2595,
+        "long_jail_pct": 2.1327,
+        "markov_short_pct": 2.2621,
+        "markov_long_pct": 2.1346
+      },
+      {
+        "id": 7,
+        "name": "Chance",
+        "group": "special",
+        "price": 0,
+        "house_cost": 0,
+        "short_jail_pct": 0.8673,
+        "long_jail_pct": 0.8156,
+        "markov_short_pct": 0.865,
+        "markov_long_pct": 0.8164
+      },
+      {
+        "id": 8,
+        "name": "Vermont Avenue",
+        "group": "lightblue",
+        "price": 100,
+        "house_cost": 50,
+        "short_jail_pct": 2.32,
+        "long_jail_pct": 2.19,
+        "markov_short_pct": 2.321,
+        "markov_long_pct": 2.1903
+      },
+      {
+        "id": 9,
+        "name": "Connecticut Avenue",
+        "group": "lightblue",
+        "price": 120,
+        "house_cost": 50,
+        "short_jail_pct": 2.301,
+        "long_jail_pct": 2.173,
+        "markov_short_pct": 2.3003,
+        "markov_long_pct": 2.1712
+      },
+      {
+        "id": 10,
+        "name": "Jail / Just Visiting",
+        "group": "special",
+        "price": 0,
+        "house_cost": 0,
+        "short_jail_pct": 6.2188,
+        "long_jail_pct": 11.5255,
+        "markov_short_pct": 6.2195,
+        "markov_long_pct": 11.5277
+      },
+      {
+        "id": 11,
+        "name": "St. Charles Place",
+        "group": "pink",
+        "price": 140,
+        "house_cost": 100,
+        "short_jail_pct": 2.7013,
+        "long_jail_pct": 2.5597,
+        "markov_short_pct": 2.7017,
+        "markov_long_pct": 2.5596
+      },
+      {
+        "id": 12,
+        "name": "Electric Company",
+        "group": "utility",
+        "price": 150,
+        "house_cost": 0,
+        "short_jail_pct": 2.6011,
+        "long_jail_pct": 2.6155,
+        "markov_short_pct": 2.604,
+        "markov_long_pct": 2.6155
+      },
+      {
+        "id": 13,
+        "name": "States Avenue",
+        "group": "pink",
+        "price": 140,
+        "house_cost": 100,
+        "short_jail_pct": 2.3708,
+        "long_jail_pct": 2.1751,
+        "markov_short_pct": 2.3721,
+        "markov_long_pct": 2.176
+      },
+      {
+        "id": 14,
+        "name": "Virginia Avenue",
+        "group": "pink",
+        "price": 160,
+        "house_cost": 100,
+        "short_jail_pct": 2.4667,
+        "long_jail_pct": 2.4223,
+        "markov_short_pct": 2.4649,
+        "markov_long_pct": 2.4253
+      },
+      {
+        "id": 15,
+        "name": "Pennsylvania Railroad",
+        "group": "railroad",
+        "price": 200,
+        "house_cost": 0,
+        "short_jail_pct": 2.9182,
+        "long_jail_pct": 2.6369,
+        "markov_short_pct": 2.92,
+        "markov_long_pct": 2.6366
+      },
+      {
+        "id": 16,
+        "name": "St. James Place",
+        "group": "orange",
+        "price": 180,
+        "house_cost": 100,
+        "short_jail_pct": 2.7924,
+        "long_jail_pct": 2.6807,
+        "markov_short_pct": 2.7924,
+        "markov_long_pct": 2.6789
+      },
+      {
+        "id": 17,
+        "name": "Community Chest",
+        "group": "special",
+        "price": 0,
+        "house_cost": 0,
+        "short_jail_pct": 2.5986,
+        "long_jail_pct": 2.2963,
+        "markov_short_pct": 2.5945,
+        "markov_long_pct": 2.2951
+      },
+      {
+        "id": 18,
+        "name": "Tennessee Avenue",
+        "group": "orange",
+        "price": 180,
+        "house_cost": 100,
+        "short_jail_pct": 2.9364,
+        "long_jail_pct": 2.8203,
+        "markov_short_pct": 2.9356,
+        "markov_long_pct": 2.8197
+      },
+      {
+        "id": 19,
+        "name": "New York Avenue",
+        "group": "orange",
+        "price": 200,
+        "house_cost": 100,
+        "short_jail_pct": 3.0832,
+        "long_jail_pct": 2.8121,
+        "markov_short_pct": 3.0852,
+        "markov_long_pct": 2.8116
+      },
+      {
+        "id": 20,
+        "name": "Free Parking",
+        "group": "special",
+        "price": 0,
+        "house_cost": 0,
+        "short_jail_pct": 2.8845,
+        "long_jail_pct": 2.8262,
+        "markov_short_pct": 2.8836,
+        "markov_long_pct": 2.8248
+      },
+      {
+        "id": 21,
+        "name": "Kentucky Avenue",
+        "group": "red",
+        "price": 220,
+        "house_cost": 150,
+        "short_jail_pct": 2.8371,
+        "long_jail_pct": 2.6125,
+        "markov_short_pct": 2.8358,
+        "markov_long_pct": 2.6142
+      },
+      {
+        "id": 22,
+        "name": "Chance",
+        "group": "special",
+        "price": 0,
+        "house_cost": 0,
+        "short_jail_pct": 1.0498,
+        "long_jail_pct": 1.0477,
+        "markov_short_pct": 1.048,
+        "markov_long_pct": 1.045
+      },
+      {
+        "id": 23,
+        "name": "Indiana Avenue",
+        "group": "red",
+        "price": 220,
+        "house_cost": 150,
+        "short_jail_pct": 2.7369,
+        "long_jail_pct": 2.5664,
+        "markov_short_pct": 2.7357,
+        "markov_long_pct": 2.5673
+      },
+      {
+        "id": 24,
+        "name": "Illinois Avenue",
+        "group": "red",
+        "price": 240,
+        "house_cost": 150,
+        "short_jail_pct": 3.1892,
+        "long_jail_pct": 2.9961,
+        "markov_short_pct": 3.1858,
+        "markov_long_pct": 2.9955
+      },
+      {
+        "id": 25,
+        "name": "B. & O. Railroad",
+        "group": "railroad",
+        "price": 200,
+        "house_cost": 0,
+        "short_jail_pct": 3.0626,
+        "long_jail_pct": 2.891,
+        "markov_short_pct": 3.0659,
+        "markov_long_pct": 2.8928
+      },
+      {
+        "id": 26,
+        "name": "Atlantic Avenue",
+        "group": "yellow",
+        "price": 260,
+        "house_cost": 150,
+        "short_jail_pct": 2.7065,
+        "long_jail_pct": 2.5392,
+        "markov_short_pct": 2.7072,
+        "markov_long_pct": 2.5401
+      },
+      {
+        "id": 27,
+        "name": "Ventnor Avenue",
+        "group": "yellow",
+        "price": 260,
+        "house_cost": 150,
+        "short_jail_pct": 2.6811,
+        "long_jail_pct": 2.5206,
+        "markov_short_pct": 2.6789,
+        "markov_long_pct": 2.5192
+      },
+      {
+        "id": 28,
+        "name": "Water Works",
+        "group": "utility",
+        "price": 150,
+        "house_cost": 0,
+        "short_jail_pct": 2.8106,
+        "long_jail_pct": 2.6546,
+        "markov_short_pct": 2.8074,
+        "markov_long_pct": 2.6548
+      },
+      {
+        "id": 29,
+        "name": "Marvin Gardens",
+        "group": "yellow",
+        "price": 280,
+        "house_cost": 150,
+        "short_jail_pct": 2.5845,
+        "long_jail_pct": 2.4378,
+        "markov_short_pct": 2.586,
+        "markov_long_pct": 2.4387
+      },
+      {
+        "id": 30,
+        "name": "Go To Jail",
+        "group": "special",
+        "price": 0,
+        "house_cost": 0,
+        "short_jail_pct": 0.0,
+        "long_jail_pct": 0.0,
+        "markov_short_pct": 0.0,
+        "markov_long_pct": 0.0
+      },
+      {
+        "id": 31,
+        "name": "Pacific Avenue",
+        "group": "green",
+        "price": 300,
+        "house_cost": 200,
+        "short_jail_pct": 2.6766,
+        "long_jail_pct": 2.5273,
+        "markov_short_pct": 2.6774,
+        "markov_long_pct": 2.5249
+      },
+      {
+        "id": 32,
+        "name": "North Carolina Avenue",
+        "group": "green",
+        "price": 300,
+        "house_cost": 200,
+        "short_jail_pct": 2.6269,
+        "long_jail_pct": 2.4788,
+        "markov_short_pct": 2.6252,
+        "markov_long_pct": 2.4769
+      },
+      {
+        "id": 33,
+        "name": "Community Chest",
+        "group": "special",
+        "price": 0,
+        "house_cost": 0,
+        "short_jail_pct": 2.3676,
+        "long_jail_pct": 2.2296,
+        "markov_short_pct": 2.3661,
+        "markov_long_pct": 2.2292
+      },
+      {
+        "id": 34,
+        "name": "Pennsylvania Avenue",
+        "group": "green",
+        "price": 320,
+        "house_cost": 200,
+        "short_jail_pct": 2.4998,
+        "long_jail_pct": 2.3579,
+        "markov_short_pct": 2.5006,
+        "markov_long_pct": 2.3576
+      },
+      {
+        "id": 35,
+        "name": "Short Line Railroad",
+        "group": "railroad",
+        "price": 200,
+        "house_cost": 0,
+        "short_jail_pct": 2.4318,
+        "long_jail_pct": 2.29,
+        "markov_short_pct": 2.4326,
+        "markov_long_pct": 2.2925
+      },
+      {
+        "id": 36,
+        "name": "Chance",
+        "group": "special",
+        "price": 0,
+        "house_cost": 0,
+        "short_jail_pct": 0.8647,
+        "long_jail_pct": 0.819,
+        "markov_short_pct": 0.8669,
+        "markov_long_pct": 0.8174
+      },
+      {
+        "id": 37,
+        "name": "Park Place",
+        "group": "darkblue",
+        "price": 350,
+        "house_cost": 200,
+        "short_jail_pct": 2.1878,
+        "long_jail_pct": 2.061,
+        "markov_short_pct": 2.1864,
+        "markov_long_pct": 2.0616
+      },
+      {
+        "id": 38,
+        "name": "Luxury Tax",
+        "group": "special",
+        "price": 0,
+        "house_cost": 0,
+        "short_jail_pct": 2.1788,
+        "long_jail_pct": 2.0551,
+        "markov_short_pct": 2.1799,
+        "markov_long_pct": 2.0558
+      },
+      {
+        "id": 39,
+        "name": "Boardwalk",
+        "group": "darkblue",
+        "price": 400,
+        "house_cost": 200,
+        "short_jail_pct": 2.6259,
+        "long_jail_pct": 2.4852,
+        "markov_short_pct": 2.626,
+        "markov_long_pct": 2.4861
+      }
+    ],
+    "jail_short_pct": 6.219,
+    "jail_long_pct": 11.526,
+    "orange_pct": 8.812,
+    "red_pct": 8.763,
+    "darkblue_pct": 4.814,
+    "railroads_pct": 11.375,
+    "illinois_pct": 3.189,
+    "new_york_pct": 3.083,
+    "tennessee_pct": 2.936,
+    "st_james_pct": 2.792,
+    "boardwalk_pct": 2.626,
+    "park_place_pct": 2.188,
+    "dice_678_exact_pct": 44.44
+  },
+  "roi_by_group": {
+    "brown": {
+      "label": "Brown",
+      "tiles": [
+        1,
+        3
+      ],
+      "tile_names": [
+        "Mediterranean Avenue",
+        "Baltic Avenue"
+      ],
+      "buy_cost": 120,
+      "house_cost": 50,
+      "landing_pct": 4.2935,
+      "landing_pct_per_tile": 2.1467,
+      "rent_cliff_2_to_3x": 3.0,
+      "levels": {
+        "0": {
+          "houses_per_tile": 0,
+          "total_houses_used": 0,
+          "total_cost": 120,
+          "expected_rent_per_opp_roll": 0.2582,
+          "opp_rolls_to_payback": 464.7,
+          "avg_rent": 6.0
+        },
+        "1": {
+          "houses_per_tile": 1,
+          "total_houses_used": 2,
+          "total_cost": 220,
+          "expected_rent_per_opp_roll": 0.6456,
+          "opp_rolls_to_payback": 340.78,
+          "avg_rent": 15.0
+        },
+        "2": {
+          "houses_per_tile": 2,
+          "total_houses_used": 4,
+          "total_cost": 320,
+          "expected_rent_per_opp_roll": 1.9367,
+          "opp_rolls_to_payback": 165.23,
+          "avg_rent": 45.0
+        },
+        "3": {
+          "houses_per_tile": 3,
+          "total_houses_used": 6,
+          "total_cost": 420,
+          "expected_rent_per_opp_roll": 5.8102,
+          "opp_rolls_to_payback": 72.29,
+          "avg_rent": 135.0
+        },
+        "4": {
+          "houses_per_tile": 4,
+          "total_houses_used": 8,
+          "total_cost": 520,
+          "expected_rent_per_opp_roll": 10.3292,
+          "opp_rolls_to_payback": 50.34,
+          "avg_rent": 240.0
+        },
+        "5": {
+          "houses_per_tile": 5,
+          "total_houses_used": 0,
+          "total_cost": 620,
+          "expected_rent_per_opp_roll": 15.0583,
+          "opp_rolls_to_payback": 41.17,
+          "avg_rent": 350.0
+        }
+      }
+    },
+    "lightblue": {
+      "label": "Light Blue",
+      "tiles": [
+        6,
+        8,
+        9
+      ],
+      "tile_names": [
+        "Oriental Avenue",
+        "Vermont Avenue",
+        "Connecticut Avenue"
+      ],
+      "buy_cost": 320,
+      "house_cost": 50,
+      "landing_pct": 6.8805,
+      "landing_pct_per_tile": 2.2935,
+      "rent_cliff_2_to_3x": 3.001,
+      "levels": {
+        "0": {
+          "houses_per_tile": 0,
+          "total_houses_used": 0,
+          "total_cost": 320,
+          "expected_rent_per_opp_roll": 0.9177,
+          "opp_rolls_to_payback": 348.7,
+          "avg_rent": 13.3
+        },
+        "1": {
+          "houses_per_tile": 1,
+          "total_houses_used": 3,
+          "total_cost": 470,
+          "expected_rent_per_opp_roll": 2.2943,
+          "opp_rolls_to_payback": 204.86,
+          "avg_rent": 33.3
+        },
+        "2": {
+          "houses_per_tile": 2,
+          "total_houses_used": 6,
+          "total_cost": 620,
+          "expected_rent_per_opp_roll": 6.4226,
+          "opp_rolls_to_payback": 96.53,
+          "avg_rent": 93.3
+        },
+        "3": {
+          "houses_per_tile": 3,
+          "total_houses_used": 9,
+          "total_cost": 770,
+          "expected_rent_per_opp_roll": 19.2677,
+          "opp_rolls_to_payback": 39.96,
+          "avg_rent": 280.0
+        },
+        "4": {
+          "houses_per_tile": 4,
+          "total_houses_used": 12,
+          "total_cost": 920,
+          "expected_rent_per_opp_roll": 28.6725,
+          "opp_rolls_to_payback": 32.09,
+          "avg_rent": 416.7
+        },
+        "5": {
+          "houses_per_tile": 5,
+          "total_houses_used": 0,
+          "total_cost": 1070,
+          "expected_rent_per_opp_roll": 38.9933,
+          "opp_rolls_to_payback": 27.44,
+          "avg_rent": 566.7
+        }
+      }
+    },
+    "pink": {
+      "label": "Pink",
+      "tiles": [
+        11,
+        13,
+        14
+      ],
+      "tile_names": [
+        "St. Charles Place",
+        "States Avenue",
+        "Virginia Avenue"
+      ],
+      "buy_cost": 440,
+      "house_cost": 100,
+      "landing_pct": 7.5388,
+      "landing_pct_per_tile": 2.5129,
+      "rent_cliff_2_to_3x": 2.917,
+      "levels": {
+        "0": {
+          "houses_per_tile": 0,
+          "total_houses_used": 0,
+          "total_cost": 440,
+          "expected_rent_per_opp_roll": 1.6064,
+          "opp_rolls_to_payback": 273.9,
+          "avg_rent": 21.3
+        },
+        "1": {
+          "houses_per_tile": 1,
+          "total_houses_used": 3,
+          "total_cost": 740,
+          "expected_rent_per_opp_roll": 4.0161,
+          "opp_rolls_to_payback": 184.26,
+          "avg_rent": 53.3
+        },
+        "2": {
+          "houses_per_tile": 2,
+          "total_houses_used": 6,
+          "total_cost": 1040,
+          "expected_rent_per_opp_roll": 12.0483,
+          "opp_rolls_to_payback": 86.32,
+          "avg_rent": 160.0
+        },
+        "3": {
+          "houses_per_tile": 3,
+          "total_houses_used": 9,
+          "total_cost": 1340,
+          "expected_rent_per_opp_roll": 35.1581,
+          "opp_rolls_to_payback": 38.11,
+          "avg_rent": 466.7
+        },
+        "4": {
+          "houses_per_tile": 4,
+          "total_houses_used": 12,
+          "total_cost": 1640,
+          "expected_rent_per_opp_roll": 48.9678,
+          "opp_rolls_to_payback": 33.49,
+          "avg_rent": 650.0
+        },
+        "5": {
+          "houses_per_tile": 5,
+          "total_houses_used": 0,
+          "total_cost": 1940,
+          "expected_rent_per_opp_roll": 60.2413,
+          "opp_rolls_to_payback": 32.2,
+          "avg_rent": 800.0
+        }
+      }
+    },
+    "orange": {
+      "label": "Orange",
+      "tiles": [
+        16,
+        18,
+        19
+      ],
+      "tile_names": [
+        "St. James Place",
+        "Tennessee Avenue",
+        "New York Avenue"
+      ],
+      "buy_cost": 560,
+      "house_cost": 100,
+      "landing_pct": 8.812,
+      "landing_pct_per_tile": 2.9373,
+      "rent_cliff_2_to_3x": 2.742,
+      "levels": {
+        "0": {
+          "houses_per_tile": 0,
+          "total_houses_used": 0,
+          "total_cost": 560,
+          "expected_rent_per_opp_roll": 2.5907,
+          "opp_rolls_to_payback": 216.16,
+          "avg_rent": 29.3
+        },
+        "1": {
+          "houses_per_tile": 1,
+          "total_houses_used": 3,
+          "total_cost": 860,
+          "expected_rent_per_opp_roll": 6.4767,
+          "opp_rolls_to_payback": 132.78,
+          "avg_rent": 73.3
+        },
+        "2": {
+          "houses_per_tile": 2,
+          "total_houses_used": 6,
+          "total_cost": 1160,
+          "expected_rent_per_opp_roll": 18.2407,
+          "opp_rolls_to_payback": 63.59,
+          "avg_rent": 206.7
+        },
+        "3": {
+          "houses_per_tile": 3,
+          "total_houses_used": 9,
+          "total_cost": 1460,
+          "expected_rent_per_opp_roll": 50.0076,
+          "opp_rolls_to_payback": 29.2,
+          "avg_rent": 566.7
+        },
+        "4": {
+          "houses_per_tile": 4,
+          "total_houses_used": 12,
+          "total_cost": 1760,
+          "expected_rent_per_opp_roll": 67.6316,
+          "opp_rolls_to_payback": 26.02,
+          "avg_rent": 766.7
+        },
+        "5": {
+          "houses_per_tile": 5,
+          "total_houses_used": 0,
+          "total_cost": 2060,
+          "expected_rent_per_opp_roll": 85.2556,
+          "opp_rolls_to_payback": 24.16,
+          "avg_rent": 966.7
+        }
+      }
+    },
+    "red": {
+      "label": "Red",
+      "tiles": [
+        21,
+        23,
+        24
+      ],
+      "tile_names": [
+        "Kentucky Avenue",
+        "Indiana Avenue",
+        "Illinois Avenue"
+      ],
+      "buy_cost": 680,
+      "house_cost": 150,
+      "landing_pct": 8.7632,
+      "landing_pct_per_tile": 2.9211,
+      "rent_cliff_2_to_3x": 2.687,
+      "levels": {
+        "0": {
+          "houses_per_tile": 0,
+          "total_houses_used": 0,
+          "total_cost": 680,
+          "expected_rent_per_opp_roll": 3.2823,
+          "opp_rolls_to_payback": 207.17,
+          "avg_rent": 37.3
+        },
+        "1": {
+          "houses_per_tile": 1,
+          "total_houses_used": 3,
+          "total_cost": 1130,
+          "expected_rent_per_opp_roll": 8.2058,
+          "opp_rolls_to_payback": 137.71,
+          "avg_rent": 93.3
+        },
+        "2": {
+          "houses_per_tile": 2,
+          "total_houses_used": 6,
+          "total_cost": 1580,
+          "expected_rent_per_opp_roll": 23.5026,
+          "opp_rolls_to_payback": 67.23,
+          "avg_rent": 266.7
+        },
+        "3": {
+          "houses_per_tile": 3,
+          "total_houses_used": 9,
+          "total_cost": 2030,
+          "expected_rent_per_opp_roll": 62.9371,
+          "opp_rolls_to_payback": 32.25,
+          "avg_rent": 716.7
+        },
+        "4": {
+          "houses_per_tile": 4,
+          "total_houses_used": 12,
+          "total_cost": 2480,
+          "expected_rent_per_opp_roll": 78.2727,
+          "opp_rolls_to_payback": 31.68,
+          "avg_rent": 891.7
+        },
+        "5": {
+          "houses_per_tile": 5,
+          "total_houses_used": 0,
+          "total_cost": 2930,
+          "expected_rent_per_opp_roll": 93.6084,
+          "opp_rolls_to_payback": 31.3,
+          "avg_rent": 1066.7
+        }
+      }
+    },
+    "yellow": {
+      "label": "Yellow",
+      "tiles": [
+        26,
+        27,
+        29
+      ],
+      "tile_names": [
+        "Atlantic Avenue",
+        "Ventnor Avenue",
+        "Marvin Gardens"
+      ],
+      "buy_cost": 800,
+      "house_cost": 150,
+      "landing_pct": 7.9721,
+      "landing_pct_per_tile": 2.6574,
+      "rent_cliff_2_to_3x": 2.402,
+      "levels": {
+        "0": {
+          "houses_per_tile": 0,
+          "total_houses_used": 0,
+          "total_cost": 800,
+          "expected_rent_per_opp_roll": 3.6111,
+          "opp_rolls_to_payback": 221.54,
+          "avg_rent": 45.3
+        },
+        "1": {
+          "houses_per_tile": 1,
+          "total_houses_used": 3,
+          "total_cost": 1250,
+          "expected_rent_per_opp_roll": 9.0277,
+          "opp_rolls_to_payback": 138.46,
+          "avg_rent": 113.3
+        },
+        "2": {
+          "houses_per_tile": 2,
+          "total_houses_used": 6,
+          "total_cost": 1700,
+          "expected_rent_per_opp_roll": 27.0831,
+          "opp_rolls_to_payback": 62.77,
+          "avg_rent": 340.0
+        },
+        "3": {
+          "houses_per_tile": 3,
+          "total_houses_used": 9,
+          "total_cost": 2150,
+          "expected_rent_per_opp_roll": 65.0686,
+          "opp_rolls_to_payback": 33.04,
+          "avg_rent": 816.7
+        },
+        "4": {
+          "houses_per_tile": 4,
+          "total_houses_used": 12,
+          "total_cost": 2600,
+          "expected_rent_per_opp_roll": 79.0197,
+          "opp_rolls_to_payback": 32.9,
+          "avg_rent": 991.7
+        },
+        "5": {
+          "houses_per_tile": 5,
+          "total_houses_used": 0,
+          "total_cost": 3050,
+          "expected_rent_per_opp_roll": 92.9708,
+          "opp_rolls_to_payback": 32.81,
+          "avg_rent": 1166.7
+        }
+      }
+    },
+    "green": {
+      "label": "Green",
+      "tiles": [
+        31,
+        32,
+        34
+      ],
+      "tile_names": [
+        "Pacific Avenue",
+        "North Carolina Avenue",
+        "Pennsylvania Avenue"
+      ],
+      "buy_cost": 920,
+      "house_cost": 200,
+      "landing_pct": 7.8032,
+      "landing_pct_per_tile": 2.6011,
+      "rent_cliff_2_to_3x": 2.276,
+      "levels": {
+        "0": {
+          "houses_per_tile": 0,
+          "total_houses_used": 0,
+          "total_cost": 920,
+          "expected_rent_per_opp_roll": 4.1576,
+          "opp_rolls_to_payback": 221.28,
+          "avg_rent": 53.3
+        },
+        "1": {
+          "houses_per_tile": 1,
+          "total_houses_used": 3,
+          "total_cost": 1520,
+          "expected_rent_per_opp_roll": 10.6441,
+          "opp_rolls_to_payback": 142.8,
+          "avg_rent": 136.7
+        },
+        "2": {
+          "houses_per_tile": 2,
+          "total_houses_used": 6,
+          "total_cost": 2120,
+          "expected_rent_per_opp_roll": 31.9322,
+          "opp_rolls_to_payback": 66.39,
+          "avg_rent": 410.0
+        },
+        "3": {
+          "houses_per_tile": 3,
+          "total_houses_used": 9,
+          "total_cost": 2720,
+          "expected_rent_per_opp_roll": 72.7283,
+          "opp_rolls_to_payback": 37.4,
+          "avg_rent": 933.3
+        },
+        "4": {
+          "houses_per_tile": 4,
+          "total_houses_used": 12,
+          "total_cost": 3320,
+          "expected_rent_per_opp_roll": 88.3346,
+          "opp_rolls_to_payback": 37.58,
+          "avg_rent": 1133.3
+        },
+        "5": {
+          "houses_per_tile": 5,
+          "total_houses_used": 0,
+          "total_cost": 3920,
+          "expected_rent_per_opp_roll": 102.6151,
+          "opp_rolls_to_payback": 38.2,
+          "avg_rent": 1316.7
+        }
+      }
+    },
+    "darkblue": {
+      "label": "Dark Blue",
+      "tiles": [
+        37,
+        39
+      ],
+      "tile_names": [
+        "Park Place",
+        "Boardwalk"
+      ],
+      "buy_cost": 750,
+      "house_cost": 200,
+      "landing_pct": 4.8137,
+      "landing_pct_per_tile": 2.4068,
+      "rent_cliff_2_to_3x": 2.273,
+      "levels": {
+        "0": {
+          "houses_per_tile": 0,
+          "total_houses_used": 0,
+          "total_cost": 750,
+          "expected_rent_per_opp_roll": 4.1573,
+          "opp_rolls_to_payback": 180.4,
+          "avg_rent": 85.0
+        },
+        "1": {
+          "houses_per_tile": 1,
+          "total_houses_used": 2,
+          "total_cost": 1150,
+          "expected_rent_per_opp_roll": 9.0804,
+          "opp_rolls_to_payback": 126.65,
+          "avg_rent": 187.5
+        },
+        "2": {
+          "houses_per_tile": 2,
+          "total_houses_used": 4,
+          "total_cost": 1550,
+          "expected_rent_per_opp_roll": 26.6943,
+          "opp_rolls_to_payback": 58.06,
+          "avg_rent": 550.0
+        },
+        "3": {
+          "houses_per_tile": 3,
+          "total_houses_used": 6,
+          "total_cost": 1950,
+          "expected_rent_per_opp_roll": 60.8282,
+          "opp_rolls_to_payback": 32.06,
+          "avg_rent": 1250.0
+        },
+        "4": {
+          "houses_per_tile": 4,
+          "total_houses_used": 8,
+          "total_cost": 2350,
+          "expected_rent_per_opp_roll": 73.0815,
+          "opp_rolls_to_payback": 32.16,
+          "avg_rent": 1500.0
+        },
+        "5": {
+          "houses_per_tile": 5,
+          "total_houses_used": 0,
+          "total_cost": 2750,
+          "expected_rent_per_opp_roll": 85.3347,
+          "opp_rolls_to_payback": 32.23,
+          "avg_rent": 1750.0
+        }
+      }
+    }
+  },
+  "scenarios": {
+    "official_hasbro": {
+      "scenario": "official_hasbro",
+      "group": "act3_rules",
+      "label": "Official Hasbro Rules (Free Parking = $0, Auctions ON)",
+      "games": 1000000,
+      "mean_turns": 304.436,
+      "sd_turns": 252.554,
+      "se_turns": 0.2526,
+      "median_turns": 215,
+      "p10_turns": 139,
+      "p90_turns": 1000,
+      "mean_est_min": 76.11,
+      "median_est_min": 53.75,
+      "stalemate_500_pct": 11.783,
+      "capped_1000_pct": 10.504,
+      "mean_fp_cash_injected": 0.0,
+      "mean_fp_hits": 0.0,
+      "winner_fp_cash": 0.0,
+      "loser_fp_cash": 0.0,
+      "shortage_32_hit_pct": 6.245,
+      "opp_blocked_games_pct": 4.947,
+      "mean_blocked_builds": 2.128,
+      "mean_max_houses_out": 17.76,
+      "upset_t60_pct": 60.992,
+      "t60_games": 999846,
+      "strat_a_win_pct": 24.975,
+      "strat_a_se_pct": 0.0433,
+      "seat_win_pcts": [
+        24.975,
+        24.973,
+        25.01,
+        25.042
+      ],
+      "t40_props_p0": 5.1477,
+      "t40_nw_p0": 1738.89,
+      "t40_props_opp": 5.1469,
+      "t40_nw_opp": 1738.84,
+      "split_half_z_turns": 0.35,
+      "split_half_z_win": 1.56,
+      "first_monopoly_win_rates": {
+        "brown": {
+          "games_first_monopoly": 609025,
+          "wins": 119658,
+          "win_pct": 19.647
+        },
+        "lightblue": {
+          "games_first_monopoly": 215676,
+          "wins": 88494,
+          "win_pct": 41.031
+        },
+        "pink": {
+          "games_first_monopoly": 231373,
+          "wins": 89069,
+          "win_pct": 38.496
+        },
+        "orange": {
+          "games_first_monopoly": 221343,
+          "wins": 103366,
+          "win_pct": 46.699
+        },
+        "red": {
+          "games_first_monopoly": 212410,
+          "wins": 68204,
+          "win_pct": 32.11
+        },
+        "yellow": {
+          "games_first_monopoly": 203147,
+          "wins": 64320,
+          "win_pct": 31.662
+        },
+        "green": {
+          "games_first_monopoly": 194905,
+          "wins": 45047,
+          "win_pct": 23.112
+        },
+        "darkblue": {
+          "games_first_monopoly": 675494,
+          "wins": 356011,
+          "win_pct": 52.704
+        }
+      }
+    },
+    "free_parking_fines": {
+      "scenario": "free_parking_fines",
+      "group": "act3_rules",
+      "label": "Free Parking Cash Jackpot (Taxes + Fines Only)",
+      "games": 1000000,
+      "mean_turns": 308.513,
+      "sd_turns": 266.981,
+      "se_turns": 0.267,
+      "median_turns": 208,
+      "p10_turns": 131,
+      "p90_turns": 1000,
+      "mean_est_min": 77.13,
+      "median_est_min": 52.0,
+      "stalemate_500_pct": 13.271,
+      "capped_1000_pct": 11.689,
+      "mean_fp_cash_injected": 3015.0,
+      "mean_fp_hits": 7.776,
+      "winner_fp_cash": 1014.76,
+      "loser_fp_cash": 666.75,
+      "shortage_32_hit_pct": 8.3,
+      "opp_blocked_games_pct": 6.71,
+      "mean_blocked_builds": 5.605,
+      "mean_max_houses_out": 18.177,
+      "upset_t60_pct": 61.717,
+      "t60_games": 999760,
+      "strat_a_win_pct": 24.977,
+      "strat_a_se_pct": 0.0433,
+      "seat_win_pcts": [
+        24.977,
+        25.01,
+        25.055,
+        24.957
+      ],
+      "t40_props_p0": 5.1505,
+      "t40_nw_p0": 1789.19,
+      "t40_props_opp": 5.1469,
+      "t40_nw_opp": 1789.42,
+      "split_half_z_turns": -1.44,
+      "split_half_z_win": 1.06,
+      "first_monopoly_win_rates": {
+        "brown": {
+          "games_first_monopoly": 600332,
+          "wins": 106787,
+          "win_pct": 17.788
+        },
+        "lightblue": {
+          "games_first_monopoly": 215149,
+          "wins": 73402,
+          "win_pct": 34.117
+        },
+        "pink": {
+          "games_first_monopoly": 230406,
+          "wins": 87520,
+          "win_pct": 37.985
+        },
+        "orange": {
+          "games_first_monopoly": 218900,
+          "wins": 101373,
+          "win_pct": 46.31
+        },
+        "red": {
+          "games_first_monopoly": 209749,
+          "wins": 70980,
+          "win_pct": 33.84
+        },
+        "yellow": {
+          "games_first_monopoly": 203058,
+          "wins": 71970,
+          "win_pct": 35.443
+        },
+        "green": {
+          "games_first_monopoly": 194925,
+          "wins": 52822,
+          "win_pct": 27.099
+        },
+        "darkblue": {
+          "games_first_monopoly": 666356,
+          "wins": 363301,
+          "win_pct": 54.521
+        }
+      }
+    },
+    "free_parking_500": {
+      "scenario": "free_parking_500",
+      "group": "act3_rules",
+      "label": "Classic Free Parking $500 Jackpot ($500 + Taxes + Fines)",
+      "games": 1000000,
+      "mean_turns": 329.638,
+      "sd_turns": 293.288,
+      "se_turns": 0.2933,
+      "median_turns": 205,
+      "p10_turns": 119,
+      "p90_turns": 1000,
+      "mean_est_min": 82.41,
+      "median_est_min": 51.25,
+      "stalemate_500_pct": 17.192,
+      "capped_1000_pct": 14.095,
+      "mean_fp_cash_injected": 8795.51,
+      "mean_fp_hits": 10.947,
+      "winner_fp_cash": 2970.21,
+      "loser_fp_cash": 1941.77,
+      "shortage_32_hit_pct": 10.616,
+      "opp_blocked_games_pct": 8.841,
+      "mean_blocked_builds": 10.33,
+      "mean_max_houses_out": 18.597,
+      "upset_t60_pct": 61.189,
+      "t60_games": 998897,
+      "strat_a_win_pct": 25.021,
+      "strat_a_se_pct": 0.0433,
+      "seat_win_pcts": [
+        25.021,
+        24.945,
+        24.969,
+        25.065
+      ],
+      "t40_props_p0": 5.1469,
+      "t40_nw_p0": 1954.11,
+      "t40_props_opp": 5.1463,
+      "t40_nw_opp": 1953.86,
+      "split_half_z_turns": -0.2,
+      "split_half_z_win": 0.49,
+      "first_monopoly_win_rates": {
+        "brown": {
+          "games_first_monopoly": 588150,
+          "wins": 98142,
+          "win_pct": 16.687
+        },
+        "lightblue": {
+          "games_first_monopoly": 211303,
+          "wins": 57488,
+          "win_pct": 27.206
+        },
+        "pink": {
+          "games_first_monopoly": 227352,
+          "wins": 80111,
+          "win_pct": 35.237
+        },
+        "orange": {
+          "games_first_monopoly": 213819,
+          "wins": 93717,
+          "win_pct": 43.83
+        },
+        "red": {
+          "games_first_monopoly": 204258,
+          "wins": 73185,
+          "win_pct": 35.83
+        },
+        "yellow": {
+          "games_first_monopoly": 202637,
+          "wins": 81466,
+          "win_pct": 40.203
+        },
+        "green": {
+          "games_first_monopoly": 194179,
+          "wins": 66689,
+          "win_pct": 34.344
+        },
+        "darkblue": {
+          "games_first_monopoly": 647486,
+          "wins": 370594,
+          "win_pct": 57.236
+        }
+      }
+    },
+    "family_house_rules": {
+      "scenario": "family_house_rules",
+      "group": "act3_rules",
+      "label": "Full Family Rules ($500 FP + No Auctions + No Jail Rent + $400 GO)",
+      "games": 1000000,
+      "mean_turns": 437.524,
+      "sd_turns": 334.278,
+      "se_turns": 0.3343,
+      "median_turns": 273,
+      "p10_turns": 141,
+      "p90_turns": 1000,
+      "mean_est_min": 109.38,
+      "median_est_min": 68.25,
+      "stalemate_500_pct": 29.496,
+      "capped_1000_pct": 22.723,
+      "mean_fp_cash_injected": 11921.22,
+      "mean_fp_hits": 14.515,
+      "winner_fp_cash": 3973.13,
+      "loser_fp_cash": 2649.36,
+      "shortage_32_hit_pct": 11.272,
+      "opp_blocked_games_pct": 9.45,
+      "mean_blocked_builds": 12.898,
+      "mean_max_houses_out": 17.961,
+      "upset_t60_pct": 65.392,
+      "t60_games": 999684,
+      "strat_a_win_pct": 24.943,
+      "strat_a_se_pct": 0.0433,
+      "seat_win_pcts": [
+        24.943,
+        25.047,
+        24.982,
+        25.029
+      ],
+      "t40_props_p0": 4.9266,
+      "t40_nw_p0": 2022.33,
+      "t40_props_opp": 4.9245,
+      "t40_nw_opp": 2023.22,
+      "split_half_z_turns": 0.29,
+      "split_half_z_win": 0.81,
+      "first_monopoly_win_rates": {
+        "brown": {
+          "games_first_monopoly": 602691,
+          "wins": 108648,
+          "win_pct": 18.027
+        },
+        "lightblue": {
+          "games_first_monopoly": 213501,
+          "wins": 58161,
+          "win_pct": 27.242
+        },
+        "pink": {
+          "games_first_monopoly": 220491,
+          "wins": 81744,
+          "win_pct": 37.074
+        },
+        "orange": {
+          "games_first_monopoly": 206218,
+          "wins": 99843,
+          "win_pct": 48.416
+        },
+        "red": {
+          "games_first_monopoly": 194684,
+          "wins": 80524,
+          "win_pct": 41.361
+        },
+        "yellow": {
+          "games_first_monopoly": 190066,
+          "wins": 85754,
+          "win_pct": 45.118
+        },
+        "green": {
+          "games_first_monopoly": 175792,
+          "wins": 71877,
+          "win_pct": 40.888
+        },
+        "darkblue": {
+          "games_first_monopoly": 540953,
+          "wins": 305390,
+          "win_pct": 56.454
+        }
+      }
+    },
+    "color_arena_4p": {
+      "scenario": "color_arena_4p",
+      "group": "act2_colors",
+      "label": "Equal-Wealth 4-Way Arena (Orange vs Red vs Light Blue vs Dark Blue)",
+      "games": 1000000,
+      "mean_turns": 73.484,
+      "sd_turns": 34.53,
+      "se_turns": 0.0345,
+      "median_turns": 68,
+      "p10_turns": 39,
+      "p90_turns": 114,
+      "mean_est_min": 18.37,
+      "median_est_min": 17.0,
+      "stalemate_500_pct": 0.021,
+      "capped_1000_pct": 0.01,
+      "mean_fp_cash_injected": 0.0,
+      "mean_fp_hits": 0.0,
+      "winner_fp_cash": 0.0,
+      "loser_fp_cash": 0.0,
+      "shortage_32_hit_pct": 29.253,
+      "opp_blocked_games_pct": 26.126,
+      "mean_blocked_builds": 2.97,
+      "mean_max_houses_out": 27.336,
+      "upset_t60_pct": 16.25,
+      "t60_games": 620522,
+      "strat_a_win_pct": 44.309,
+      "strat_a_se_pct": 0.0497,
+      "seat_win_pcts": [
+        44.309,
+        18.693,
+        28.982,
+        8.016
+      ],
+      "t40_props_p0": 7.1054,
+      "t40_nw_p0": 2148.41,
+      "t40_props_opp": 5.2497,
+      "t40_nw_opp": 1429.43,
+      "split_half_z_turns": 0.48,
+      "split_half_z_win": 1.44,
+      "first_monopoly_win_rates": {
+        "brown": {
+          "games_first_monopoly": 0,
+          "wins": 0,
+          "win_pct": 0.0
+        },
+        "lightblue": {
+          "games_first_monopoly": 1000000,
+          "wins": 289816,
+          "win_pct": 28.982
+        },
+        "pink": {
+          "games_first_monopoly": 0,
+          "wins": 0,
+          "win_pct": 0.0
+        },
+        "orange": {
+          "games_first_monopoly": 1000000,
+          "wins": 443095,
+          "win_pct": 44.309
+        },
+        "red": {
+          "games_first_monopoly": 1000000,
+          "wins": 186928,
+          "win_pct": 18.693
+        },
+        "yellow": {
+          "games_first_monopoly": 0,
+          "wins": 0,
+          "win_pct": 0.0
+        },
+        "green": {
+          "games_first_monopoly": 0,
+          "wins": 0,
+          "win_pct": 0.0
+        },
+        "darkblue": {
+          "games_first_monopoly": 1000000,
+          "wins": 80161,
+          "win_pct": 8.016
+        }
+      }
+    },
+    "vault32_hoard": {
+      "scenario": "vault32_hoard",
+      "group": "act2_vault32",
+      "label": "32-House Vault Lock: Hoard 4 Houses (Bank = 0/32 Locked)",
+      "games": 1000000,
+      "mean_turns": 77.751,
+      "sd_turns": 59.991,
+      "se_turns": 0.06,
+      "median_turns": 65,
+      "p10_turns": 37,
+      "p90_turns": 124,
+      "mean_est_min": 19.44,
+      "median_est_min": 16.25,
+      "stalemate_500_pct": 0.304,
+      "capped_1000_pct": 0.112,
+      "mean_fp_cash_injected": 0.0,
+      "mean_fp_hits": 0.0,
+      "winner_fp_cash": 0.0,
+      "loser_fp_cash": 0.0,
+      "shortage_32_hit_pct": 100.0,
+      "opp_blocked_games_pct": 99.997,
+      "mean_blocked_builds": 128.402,
+      "mean_max_houses_out": 32.0,
+      "upset_t60_pct": 3.689,
+      "t60_games": 583136,
+      "strat_a_win_pct": 98.051,
+      "strat_a_se_pct": 0.0138,
+      "seat_win_pcts": [
+        98.051,
+        1.399,
+        0.551,
+        0.0
+      ],
+      "t40_props_p0": 14.6079,
+      "t40_nw_p0": 5381.17,
+      "t40_props_opp": 2.7756,
+      "t40_nw_opp": 841.07,
+      "split_half_z_turns": -0.07,
+      "split_half_z_win": -0.78,
+      "first_monopoly_win_rates": {
+        "brown": {
+          "games_first_monopoly": 0,
+          "wins": 0,
+          "win_pct": 0.0
+        },
+        "lightblue": {
+          "games_first_monopoly": 1000000,
+          "wins": 980508,
+          "win_pct": 98.051
+        },
+        "pink": {
+          "games_first_monopoly": 0,
+          "wins": 0,
+          "win_pct": 0.0
+        },
+        "orange": {
+          "games_first_monopoly": 0,
+          "wins": 0,
+          "win_pct": 0.0
+        },
+        "red": {
+          "games_first_monopoly": 1000000,
+          "wins": 13985,
+          "win_pct": 1.399
+        },
+        "yellow": {
+          "games_first_monopoly": 0,
+          "wins": 0,
+          "win_pct": 0.0
+        },
+        "green": {
+          "games_first_monopoly": 0,
+          "wins": 0,
+          "win_pct": 0.0
+        },
+        "darkblue": {
+          "games_first_monopoly": 1000000,
+          "wins": 5507,
+          "win_pct": 0.551
+        }
+      }
+    },
+    "vault32_hotel_trap": {
+      "scenario": "vault32_hotel_trap",
+      "group": "act2_vault32",
+      "label": "32-House Vault Lock: Upgrade to Hotels (Releases 12 Houses!)",
+      "games": 1000000,
+      "mean_turns": 42.313,
+      "sd_turns": 25.036,
+      "se_turns": 0.025,
+      "median_turns": 37,
+      "p10_turns": 18,
+      "p90_turns": 73,
+      "mean_est_min": 10.58,
+      "median_est_min": 9.25,
+      "stalemate_500_pct": 0.005,
+      "capped_1000_pct": 0.004,
+      "mean_fp_cash_injected": 0.0,
+      "mean_fp_hits": 0.0,
+      "winner_fp_cash": 0.0,
+      "loser_fp_cash": 0.0,
+      "shortage_32_hit_pct": 100.0,
+      "opp_blocked_games_pct": 69.148,
+      "mean_blocked_builds": 2.9,
+      "mean_max_houses_out": 32.0,
+      "upset_t60_pct": 10.529,
+      "t60_games": 187466,
+      "strat_a_win_pct": 78.248,
+      "strat_a_se_pct": 0.0413,
+      "seat_win_pcts": [
+        78.248,
+        16.724,
+        5.028,
+        0.0
+      ],
+      "t40_props_p0": 14.1088,
+      "t40_nw_p0": 3947.96,
+      "t40_props_opp": 2.9523,
+      "t40_nw_opp": 933.14,
+      "split_half_z_turns": -0.01,
+      "split_half_z_win": 1.8,
+      "first_monopoly_win_rates": {
+        "brown": {
+          "games_first_monopoly": 0,
+          "wins": 0,
+          "win_pct": 0.0
+        },
+        "lightblue": {
+          "games_first_monopoly": 1000000,
+          "wins": 782476,
+          "win_pct": 78.248
+        },
+        "pink": {
+          "games_first_monopoly": 0,
+          "wins": 0,
+          "win_pct": 0.0
+        },
+        "orange": {
+          "games_first_monopoly": 0,
+          "wins": 0,
+          "win_pct": 0.0
+        },
+        "red": {
+          "games_first_monopoly": 1000000,
+          "wins": 167242,
+          "win_pct": 16.724
+        },
+        "yellow": {
+          "games_first_monopoly": 0,
+          "wins": 0,
+          "win_pct": 0.0
+        },
+        "green": {
+          "games_first_monopoly": 0,
+          "wins": 0,
+          "win_pct": 0.0
+        },
+        "darkblue": {
+          "games_first_monopoly": 1000000,
+          "wins": 50282,
+          "win_pct": 5.028
+        }
+      }
+    },
+    "jail_always_pay": {
+      "scenario": "jail_always_pay",
+      "group": "act4_jail",
+      "label": "Full Game Jail Policy: Always Pay $50 Early",
+      "games": 1000000,
+      "mean_turns": 293.244,
+      "sd_turns": 252.913,
+      "se_turns": 0.2529,
+      "median_turns": 204,
+      "p10_turns": 134,
+      "p90_turns": 1000,
+      "mean_est_min": 73.31,
+      "median_est_min": 51.0,
+      "stalemate_500_pct": 11.36,
+      "capped_1000_pct": 10.347,
+      "mean_fp_cash_injected": 0.0,
+      "mean_fp_hits": 0.0,
+      "winner_fp_cash": 0.0,
+      "loser_fp_cash": 0.0,
+      "shortage_32_hit_pct": 6.145,
+      "opp_blocked_games_pct": 4.838,
+      "mean_blocked_builds": 1.957,
+      "mean_max_houses_out": 17.731,
+      "upset_t60_pct": 60.6,
+      "t60_games": 999788,
+      "strat_a_win_pct": 25.014,
+      "strat_a_se_pct": 0.0433,
+      "seat_win_pcts": [
+        25.014,
+        24.951,
+        25.011,
+        25.023
+      ],
+      "t40_props_p0": 5.153,
+      "t40_nw_p0": 1738.82,
+      "t40_props_opp": 5.1513,
+      "t40_nw_opp": 1738.54,
+      "split_half_z_turns": 1.16,
+      "split_half_z_win": -0.98,
+      "first_monopoly_win_rates": {
+        "brown": {
+          "games_first_monopoly": 610289,
+          "wins": 120582,
+          "win_pct": 19.758
+        },
+        "lightblue": {
+          "games_first_monopoly": 216615,
+          "wins": 89830,
+          "win_pct": 41.47
+        },
+        "pink": {
+          "games_first_monopoly": 232035,
+          "wins": 88371,
+          "win_pct": 38.085
+        },
+        "orange": {
+          "games_first_monopoly": 221656,
+          "wins": 103191,
+          "win_pct": 46.555
+        },
+        "red": {
+          "games_first_monopoly": 212450,
+          "wins": 68256,
+          "win_pct": 32.128
+        },
+        "yellow": {
+          "games_first_monopoly": 202725,
+          "wins": 64333,
+          "win_pct": 31.734
+        },
+        "green": {
+          "games_first_monopoly": 193424,
+          "wins": 44286,
+          "win_pct": 22.896
+        },
+        "darkblue": {
+          "games_first_monopoly": 674187,
+          "wins": 355312,
+          "win_pct": 52.702
+        }
+      }
+    },
+    "jail_always_stay": {
+      "scenario": "jail_always_stay",
+      "group": "act4_jail",
+      "label": "Full Game Jail Policy: Always Stay 3 Turns",
+      "games": 1000000,
+      "mean_turns": 296.676,
+      "sd_turns": 252.943,
+      "se_turns": 0.2529,
+      "median_turns": 208,
+      "p10_turns": 135,
+      "p90_turns": 1000,
+      "mean_est_min": 74.17,
+      "median_est_min": 52.0,
+      "stalemate_500_pct": 11.481,
+      "capped_1000_pct": 10.415,
+      "mean_fp_cash_injected": 0.0,
+      "mean_fp_hits": 0.0,
+      "winner_fp_cash": 0.0,
+      "loser_fp_cash": 0.0,
+      "shortage_32_hit_pct": 6.182,
+      "opp_blocked_games_pct": 4.886,
+      "mean_blocked_builds": 2.132,
+      "mean_max_houses_out": 17.734,
+      "upset_t60_pct": 60.582,
+      "t60_games": 999818,
+      "strat_a_win_pct": 25.083,
+      "strat_a_se_pct": 0.0433,
+      "seat_win_pcts": [
+        25.083,
+        24.854,
+        25.01,
+        25.054
+      ],
+      "t40_props_p0": 5.0003,
+      "t40_nw_p0": 1735.8,
+      "t40_props_opp": 5.1532,
+      "t40_nw_opp": 1738.17,
+      "split_half_z_turns": -0.13,
+      "split_half_z_win": 1.11,
+      "first_monopoly_win_rates": {
+        "brown": {
+          "games_first_monopoly": 608661,
+          "wins": 120958,
+          "win_pct": 19.873
+        },
+        "lightblue": {
+          "games_first_monopoly": 215814,
+          "wins": 89367,
+          "win_pct": 41.409
+        },
+        "pink": {
+          "games_first_monopoly": 231969,
+          "wins": 89089,
+          "win_pct": 38.406
+        },
+        "orange": {
+          "games_first_monopoly": 221237,
+          "wins": 103029,
+          "win_pct": 46.57
+        },
+        "red": {
+          "games_first_monopoly": 212261,
+          "wins": 68462,
+          "win_pct": 32.254
+        },
+        "yellow": {
+          "games_first_monopoly": 202951,
+          "wins": 64435,
+          "win_pct": 31.749
+        },
+        "green": {
+          "games_first_monopoly": 193634,
+          "wins": 44760,
+          "win_pct": 23.116
+        },
+        "darkblue": {
+          "games_first_monopoly": 674125,
+          "wins": 354012,
+          "win_pct": 52.514
+        }
+      }
+    },
+    "jail_smart_flip": {
+      "scenario": "jail_smart_flip",
+      "group": "act4_jail",
+      "label": "Full Game Jail Policy: Smart Flip (Pay Early -> Stay Late)",
+      "games": 1000000,
+      "mean_turns": 296.021,
+      "sd_turns": 252.898,
+      "se_turns": 0.2529,
+      "median_turns": 207,
+      "p10_turns": 135,
+      "p90_turns": 1000,
+      "mean_est_min": 74.01,
+      "median_est_min": 51.75,
+      "stalemate_500_pct": 11.448,
+      "capped_1000_pct": 10.396,
+      "mean_fp_cash_injected": 0.0,
+      "mean_fp_hits": 0.0,
+      "winner_fp_cash": 0.0,
+      "loser_fp_cash": 0.0,
+      "shortage_32_hit_pct": 6.146,
+      "opp_blocked_games_pct": 4.837,
+      "mean_blocked_builds": 2.087,
+      "mean_max_houses_out": 17.73,
+      "upset_t60_pct": 60.671,
+      "t60_games": 999830,
+      "strat_a_win_pct": 25.909,
+      "strat_a_se_pct": 0.0438,
+      "seat_win_pcts": [
+        25.909,
+        24.627,
+        24.731,
+        24.733
+      ],
+      "t40_props_p0": 5.1485,
+      "t40_nw_p0": 1739.17,
+      "t40_props_opp": 5.151,
+      "t40_nw_opp": 1738.5,
+      "split_half_z_turns": -2.2,
+      "split_half_z_win": -1.36,
+      "first_monopoly_win_rates": {
+        "brown": {
+          "games_first_monopoly": 609780,
+          "wins": 120308,
+          "win_pct": 19.73
+        },
+        "lightblue": {
+          "games_first_monopoly": 216803,
+          "wins": 89245,
+          "win_pct": 41.164
+        },
+        "pink": {
+          "games_first_monopoly": 232476,
+          "wins": 89007,
+          "win_pct": 38.287
+        },
+        "orange": {
+          "games_first_monopoly": 220948,
+          "wins": 102555,
+          "win_pct": 46.416
+        },
+        "red": {
+          "games_first_monopoly": 212238,
+          "wins": 68598,
+          "win_pct": 32.321
+        },
+        "yellow": {
+          "games_first_monopoly": 202401,
+          "wins": 64569,
+          "win_pct": 31.902
+        },
+        "green": {
+          "games_first_monopoly": 193523,
+          "wins": 44330,
+          "win_pct": 22.907
+        },
+        "darkblue": {
+          "games_first_monopoly": 674913,
+          "wins": 355580,
+          "win_pct": 52.685
+        }
+      }
+    },
+    "jail_lategame_bunker": {
+      "scenario": "jail_lategame_bunker",
+      "group": "act4_jail",
+      "label": "Late-Game 3-House Minefield: Stay in Jail vs Pay $50",
+      "games": 1000000,
+      "mean_turns": 66.85,
+      "sd_turns": 32.942,
+      "se_turns": 0.0329,
+      "median_turns": 61,
+      "p10_turns": 35,
+      "p90_turns": 104,
+      "mean_est_min": 16.71,
+      "median_est_min": 15.25,
+      "stalemate_500_pct": 0.022,
+      "capped_1000_pct": 0.008,
+      "mean_fp_cash_injected": 0.0,
+      "mean_fp_hits": 0.0,
+      "winner_fp_cash": 0.0,
+      "loser_fp_cash": 0.0,
+      "shortage_32_hit_pct": 100.0,
+      "opp_blocked_games_pct": 77.592,
+      "mean_blocked_builds": 20.38,
+      "mean_max_houses_out": 32.0,
+      "upset_t60_pct": 15.287,
+      "t60_games": 523893,
+      "strat_a_win_pct": 55.434,
+      "strat_a_se_pct": 0.0497,
+      "seat_win_pcts": [
+        39.606,
+        40.527,
+        3.18,
+        16.687
+      ],
+      "t40_props_p0": 8.102,
+      "t40_nw_p0": 2417.88,
+      "t40_props_opp": 4.9739,
+      "t40_nw_opp": 1520.77,
+      "split_half_z_turns": 0.76,
+      "split_half_z_win": -0.93,
+      "first_monopoly_win_rates": {
+        "brown": {
+          "games_first_monopoly": 0,
+          "wins": 0,
+          "win_pct": 0.0
+        },
+        "lightblue": {
+          "games_first_monopoly": 1000000,
+          "wins": 31796,
+          "win_pct": 3.18
+        },
+        "pink": {
+          "games_first_monopoly": 0,
+          "wins": 0,
+          "win_pct": 0.0
+        },
+        "orange": {
+          "games_first_monopoly": 1000000,
+          "wins": 396057,
+          "win_pct": 39.606
+        },
+        "red": {
+          "games_first_monopoly": 1000000,
+          "wins": 405273,
+          "win_pct": 40.527
+        },
+        "yellow": {
+          "games_first_monopoly": 0,
+          "wins": 0,
+          "win_pct": 0.0
+        },
+        "green": {
+          "games_first_monopoly": 0,
+          "wins": 0,
+          "win_pct": 0.0
+        },
+        "darkblue": {
+          "games_first_monopoly": 1000000,
+          "wins": 166874,
+          "win_pct": 16.687
+        }
+      }
+    }
+  },
+  "comparisons": {
+    "orange_vs_darkblue_landing": {
+      "description": "Orange 3-tile landing rate beats Dark Blue 2-tile landing rate",
+      "p1_pct": 8.812,
+      "p2_pct": 4.814,
+      "diff_pp": 3.998,
+      "ratio": 1.831,
+      "z_score": 1125.6
+    },
+    "illinois_vs_boardwalk_landing": {
+      "description": "Illinois Avenue beats Boardwalk landing rate",
+      "p1_pct": 3.189,
+      "p2_pct": 2.626,
+      "diff_pp": 0.563,
+      "ratio": 1.215,
+      "z_score": 237.1
+    },
+    "arena_orange_vs_darkblue_win": {
+      "description": "Orange crushes Dark Blue in 1M equal-wealth 4p games (zero seat bias)",
+      "p1_pct": 44.309,
+      "p2_pct": 8.016,
+      "diff_pp": 36.293,
+      "ratio": 5.528,
+      "z_score": 641.1
+    },
+    "arena_red_vs_darkblue_win": {
+      "description": "Red beats Dark Blue in 1M equal-wealth 4p games",
+      "p1_pct": 18.693,
+      "p2_pct": 8.016,
+      "diff_pp": 10.677,
+      "ratio": 2.332,
+      "z_score": 224.7
+    },
+    "arena_lightblue_vs_darkblue_win": {
+      "description": "Light Blue beats Dark Blue in 1M equal-wealth 4p games",
+      "p1_pct": 28.982,
+      "p2_pct": 8.016,
+      "diff_pp": 20.966,
+      "ratio": 3.616,
+      "z_score": 396.5
+    },
+    "vault32_hoard_vs_hotel_trap": {
+      "description": "32-House Vault Lock: Hoarding 4 Houses crushes Upgrading to Hotels",
+      "p1_pct": 98.051,
+      "p2_pct": 78.248,
+      "diff_pp": 19.803,
+      "ratio": 1.253,
+      "z_score": 455.1
+    },
+    "vault32_rival_loss_explosion": {
+      "description": "Upgrading to Hotels explodes rivals' combined win rate >11x",
+      "p1_pct": 21.752,
+      "p2_pct": 1.949,
+      "diff_pp": 19.803,
+      "ratio": 11.161,
+      "z_score": 455.1
+    },
+    "official_vs_fp_fines_turns": {
+      "a": "official_hasbro",
+      "b": "free_parking_fines",
+      "description": "Free Parking (taxes+fines) lengthens 4p Monopoly games",
+      "a_mean_turns": 304.436,
+      "b_mean_turns": 308.513,
+      "a_median_turns": 215,
+      "b_median_turns": 208,
+      "diff_turns": 4.077,
+      "pct_change": 1.34,
+      "ratio_b_over_a": 1.013,
+      "median_ratio": 0.967,
+      "z_score": 11.1
+    },
+    "official_vs_fp_500_turns": {
+      "a": "official_hasbro",
+      "b": "free_parking_500",
+      "description": "Classic $500 Free Parking Jackpot lengthens 4p Monopoly games",
+      "a_mean_turns": 304.436,
+      "b_mean_turns": 329.638,
+      "a_median_turns": 215,
+      "b_median_turns": 205,
+      "diff_turns": 25.202,
+      "pct_change": 8.28,
+      "ratio_b_over_a": 1.083,
+      "median_ratio": 0.953,
+      "z_score": 65.1
+    },
+    "official_vs_family_turns": {
+      "a": "official_hasbro",
+      "b": "family_house_rules",
+      "description": "Full Family Night Rules explode 4p Monopoly mean length",
+      "a_mean_turns": 304.436,
+      "b_mean_turns": 437.524,
+      "a_median_turns": 215,
+      "b_median_turns": 273,
+      "diff_turns": 133.088,
+      "pct_change": 43.72,
+      "ratio_b_over_a": 1.437,
+      "median_ratio": 1.27,
+      "z_score": 317.6
+    },
+    "official_vs_fp_fines_stalemate500": {
+      "description": "Free Parking (taxes+fines) increases >=500-turn stalemates",
+      "p1_pct": 13.271,
+      "p2_pct": 11.783,
+      "diff_pp": 1.488,
+      "ratio": 1.126,
+      "z_score": 31.8
+    },
+    "official_vs_fp_500_stalemate500": {
+      "description": "Classic $500 Free Parking surges >=500-turn stalemates +45%",
+      "p1_pct": 17.192,
+      "p2_pct": 11.783,
+      "diff_pp": 5.409,
+      "ratio": 1.459,
+      "z_score": 109.0
+    },
+    "official_vs_family_stalemate500": {
+      "description": "Family Night Rules explode >=500-turn stalemates 2.5x",
+      "p1_pct": 29.496,
+      "p2_pct": 11.783,
+      "diff_pp": 17.713,
+      "ratio": 2.503,
+      "z_score": 317.2
+    },
+    "official_vs_family_cap1000": {
+      "description": "Family Night Rules more than double endless 1,000-turn games",
+      "p1_pct": 22.723,
+      "p2_pct": 10.504,
+      "diff_pp": 12.219,
+      "ratio": 2.163,
+      "z_score": 235.3
+    },
+    "jail_smart_vs_always_pay": {
+      "description": "Smart Jail Flip (Pay Early -> Stay Late) beats Always Pay $50",
+      "p1_pct": 25.909,
+      "p2_pct": 25.014,
+      "diff_pp": 0.895,
+      "ratio": 1.036,
+      "z_score": 14.5
+    },
+    "jail_smart_vs_always_stay": {
+      "description": "Smart Jail Flip beats Always Stay 3 Turns",
+      "p1_pct": 25.909,
+      "p2_pct": 25.083,
+      "diff_pp": 0.826,
+      "ratio": 1.033,
+      "z_score": 13.4
+    },
+    "jail_lategame_stay_vs_pay": {
+      "description": "Late-Game 3-House Minefield: Staying in Jail crushes Paying $50",
+      "p1_pct": 55.434,
+      "p2_pct": 44.566,
+      "diff_pp": 10.868,
+      "ratio": 1.244,
+      "z_score": 154.6
+    }
+  }
+}

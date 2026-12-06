@@ -1,0 +1,2104 @@
+{
+  "episode": "013-pokemon-card-set",
+  "set_name": "Scarlet & Violet \u2014 Surging Sparks",
+  "seed": 20261206,
+  "trials_per_experiment": 1000000,
+  "total_packs_equivalent_simulated": 3533300000,
+  "pack_price_usd": 4.49,
+  "box_packs": 36,
+  "box_price_usd": 161.64,
+  "total_cards": 252,
+  "main_set_cards": 191,
+  "secret_cards": 61,
+  "rev_holo_cards": 165,
+  "true_master_cards": 417,
+  "singles_full_set_usd": 750.7,
+  "pikachu_sir_single_usd": 208.0,
+  "tiers": [
+    {
+      "key": "common",
+      "label": "Common",
+      "count": 88,
+      "group": "A_common",
+      "rate_per_pack": 4.0,
+      "specific_card_odds_1_in": 22.0,
+      "avg_single_usd": 0.05,
+      "tier_singles_total_usd": 4.4,
+      "mean_packs": 109.8,
+      "median_packs": 105.0,
+      "mean_usd": 492.82
+    },
+    {
+      "key": "uncommon",
+      "label": "Uncommon",
+      "count": 61,
+      "group": "B_uncommon",
+      "rate_per_pack": 3.0,
+      "specific_card_odds_1_in": 20.3,
+      "avg_single_usd": 0.1,
+      "tier_singles_total_usd": 6.1,
+      "mean_packs": 94.3,
+      "median_packs": 90.0,
+      "mean_usd": 423.36
+    },
+    {
+      "key": "rare",
+      "label": "Holo Rare",
+      "count": 16,
+      "group": "E_slot10",
+      "rate_per_pack": 0.7632,
+      "specific_card_odds_1_in": 21.0,
+      "avg_single_usd": 0.25,
+      "tier_singles_total_usd": 4.0,
+      "mean_packs": 70.9,
+      "median_packs": 66.0,
+      "mean_usd": 318.21
+    },
+    {
+      "key": "double_rare",
+      "label": "Double Rare (ex)",
+      "count": 18,
+      "group": "E_slot10",
+      "rate_per_pack": 0.1694,
+      "specific_card_odds_1_in": 106.3,
+      "avg_single_usd": 1.25,
+      "tier_singles_total_usd": 22.5,
+      "mean_packs": 371.5,
+      "median_packs": 348.0,
+      "mean_usd": 1667.96
+    },
+    {
+      "key": "ace_spec",
+      "label": "ACE SPEC Rare",
+      "count": 8,
+      "group": "C_slot8",
+      "rate_per_pack": 0.0503,
+      "specific_card_odds_1_in": 159.0,
+      "avg_single_usd": 1.5,
+      "tier_singles_total_usd": 12.0,
+      "mean_packs": 432.1,
+      "median_packs": 396.0,
+      "mean_usd": 1940.31
+    },
+    {
+      "key": "illustration_rare",
+      "label": "Illustration Rare",
+      "count": 23,
+      "group": "D_slot9",
+      "rate_per_pack": 0.0767,
+      "specific_card_odds_1_in": 299.9,
+      "avg_single_usd": 4.5,
+      "tier_singles_total_usd": 103.5,
+      "mean_packs": 1120.2,
+      "median_packs": 1054.0,
+      "mean_usd": 5029.78
+    },
+    {
+      "key": "ultra_rare",
+      "label": "Ultra Rare (Full Art)",
+      "count": 21,
+      "group": "E_slot10",
+      "rate_per_pack": 0.0674,
+      "specific_card_odds_1_in": 311.6,
+      "avg_single_usd": 2.2,
+      "tier_singles_total_usd": 46.2,
+      "mean_packs": 1135.5,
+      "median_packs": 1068.0,
+      "mean_usd": 5098.57
+    },
+    {
+      "key": "sir",
+      "label": "Special Illustration Rare",
+      "count": 11,
+      "group": "D_slot9",
+      "rate_per_pack": 0.0115,
+      "specific_card_odds_1_in": 956.5,
+      "avg_single_usd": 42.0,
+      "tier_singles_total_usd": 462.0,
+      "mean_packs": 2887.9,
+      "median_packs": 2672.0,
+      "mean_usd": 12966.85
+    },
+    {
+      "key": "hyper_rare",
+      "label": "Hyper Rare (Gold)",
+      "count": 6,
+      "group": "D_slot9",
+      "rate_per_pack": 0.0053,
+      "specific_card_odds_1_in": 1132.1,
+      "avg_single_usd": 15.0,
+      "tier_singles_total_usd": 90.0,
+      "mean_packs": 2774.3,
+      "median_packs": 2508.0,
+      "mean_usd": 12456.46
+    }
+  ],
+  "solo_full_252": {
+    "mean_packs": 3533.3,
+    "median_packs": 3294.0,
+    "p10_packs": 2128.0,
+    "p90_packs": 5235.0,
+    "p99_packs": 7700.0,
+    "mean_boxes": 98.1,
+    "median_boxes": 91.5,
+    "mean_usd": 15864.6,
+    "median_usd": 14790.06,
+    "p10_usd": 9554.72,
+    "p90_usd": 23505.15,
+    "p99_usd": 34573.0
+  },
+  "solo_main_191": {
+    "mean_packs": 493.3,
+    "median_packs": 460.0,
+    "p10_packs": 307.0,
+    "p90_packs": 721.0,
+    "p99_packs": 1072.0,
+    "mean_boxes": 13.7,
+    "median_boxes": 12.8,
+    "mean_usd": 2215.06,
+    "median_usd": 2065.4,
+    "p10_usd": 1378.43,
+    "p90_usd": 3237.29,
+    "p99_usd": 4813.28
+  },
+  "solo_master_417": {
+    "mean_packs": 3533.3,
+    "median_packs": 3294.0,
+    "p10_packs": 2128.0,
+    "p90_packs": 5235.0,
+    "p99_packs": 7700.0,
+    "mean_boxes": 98.1,
+    "median_boxes": 91.5,
+    "mean_usd": 15864.6,
+    "median_usd": 14790.06,
+    "p10_usd": 9554.72,
+    "p90_usd": 23505.15,
+    "p99_usd": 34573.0
+  },
+  "uniform_equal_odds_252": {
+    "mean_packs": 151.7,
+    "median_packs": 146.0,
+    "p10_packs": 117.0,
+    "p90_packs": 193.0,
+    "p99_packs": 251.0,
+    "mean_boxes": 4.2,
+    "median_boxes": 4.1,
+    "mean_usd": 681.0,
+    "median_usd": 655.54,
+    "p10_usd": 525.33,
+    "p90_usd": 866.57,
+    "p99_usd": 1126.99
+  },
+  "pikachu_chase_card": {
+    "mean_packs": 956.6,
+    "median_packs": 662.0,
+    "p10_packs": 101.0,
+    "p90_packs": 2204.0,
+    "p99_packs": 4411.0,
+    "mean_boxes": 26.6,
+    "median_boxes": 18.4,
+    "mean_usd": 4295.32,
+    "median_usd": 2972.38,
+    "p10_usd": 453.49,
+    "p90_usd": 9895.96,
+    "p99_usd": 19805.39
+  },
+  "bottleneck_share": {
+    "sir_last_pct": 53.23,
+    "hyper_rare_last_pct": 44.94,
+    "other_last_pct": 1.83
+  },
+  "trading": [
+    {
+      "group_size": 1,
+      "friends_added": 0,
+      "label": "Solo (Just You)",
+      "mean_packs_each": 3533.3,
+      "median_packs_each": 3294.0,
+      "p90_packs_each": 5235.0,
+      "mean_cost_each_usd": 15864.6,
+      "median_cost_each_usd": 14790.06,
+      "savings_vs_solo_pct": 0.0
+    },
+    {
+      "group_size": 2,
+      "friends_added": 1,
+      "label": "You + 1 Friend",
+      "mean_packs_each": 2696.9,
+      "median_packs_each": 2572.5,
+      "p90_packs_each": 3716.5,
+      "mean_cost_each_usd": 12109.15,
+      "median_cost_each_usd": 11550.53,
+      "savings_vs_solo_pct": 23.7
+    },
+    {
+      "group_size": 6,
+      "friends_added": 5,
+      "label": "You + 5 Friends",
+      "mean_packs_each": 1925.5,
+      "median_packs_each": 1875.2,
+      "p90_packs_each": 2404.8,
+      "mean_cost_each_usd": 8645.46,
+      "median_cost_each_usd": 8419.5,
+      "savings_vs_solo_pct": 45.5
+    },
+    {
+      "group_size": 20,
+      "friends_added": 19,
+      "label": "20-Person Card Club",
+      "mean_packs_each": 1511.7,
+      "median_packs_each": 1490.4,
+      "p90_packs_each": 1746.2,
+      "mean_cost_each_usd": 6787.58,
+      "median_cost_each_usd": 6691.9,
+      "savings_vs_solo_pct": 57.2
+    },
+    {
+      "group_size": 50,
+      "friends_added": 49,
+      "label": "50-Person League",
+      "mean_packs_each": 1352.1,
+      "median_packs_each": 1340.7,
+      "p90_packs_each": 1497.7,
+      "mean_cost_each_usd": 6071.12,
+      "median_cost_each_usd": 6019.92,
+      "savings_vs_solo_pct": 61.7
+    },
+    {
+      "group_size": 999999,
+      "friends_added": 999998,
+      "label": "Infinite Friends (Math Floor)",
+      "mean_packs_each": 1132.1,
+      "median_packs_each": 1132.1,
+      "p90_packs_each": 1132.1,
+      "mean_cost_each_usd": 5083.02,
+      "median_cost_each_usd": 5083.02,
+      "savings_vs_solo_pct": 68.0
+    }
+  ],
+  "infinite_friends_floor": {
+    "packs_each": 1132.1,
+    "usd_each": 5083.02,
+    "ratio_vs_singles": 6.8
+  },
+  "singles_cutoff_sweep": [
+    {
+      "packs": 0,
+      "boxes": 0.0,
+      "pack_spend_usd": 0.0,
+      "mean_cards_owned": 0.0,
+      "pct_complete": 0.0,
+      "next_pack_dupe_pct": 0.0,
+      "next_pack_new_ev_usd": 2.03,
+      "mean_missing_singles_usd": 750.7,
+      "mean_total_cost_usd": 750.7,
+      "median_total_cost_usd": 750.7,
+      "p10_total_cost_usd": 750.7,
+      "p90_total_cost_usd": 750.7,
+      "mean_net_after_dupe_sales_usd": 750.7
+    },
+    {
+      "packs": 1,
+      "boxes": 0.03,
+      "pack_spend_usd": 4.49,
+      "mean_cards_owned": 8.14,
+      "pct_complete": 3.23,
+      "next_pack_dupe_pct": 4.52,
+      "next_pack_new_ev_usd": 2.0,
+      "mean_missing_singles_usd": 748.67,
+      "mean_total_cost_usd": 753.16,
+      "median_total_cost_usd": 754.34,
+      "p10_total_cost_usd": 751.09,
+      "p90_total_cost_usd": 754.79,
+      "mean_net_after_dupe_sales_usd": 753.16
+    },
+    {
+      "packs": 6,
+      "boxes": 0.17,
+      "pack_spend_usd": 26.94,
+      "mean_cards_owned": 43.67,
+      "pct_complete": 17.33,
+      "next_pack_dupe_pct": 24.14,
+      "next_pack_new_ev_usd": 1.83,
+      "mean_missing_singles_usd": 739.06,
+      "mean_total_cost_usd": 766.0,
+      "median_total_cost_usd": 769.44,
+      "p10_total_cost_usd": 758.29,
+      "p90_total_cost_usd": 773.39,
+      "mean_net_after_dupe_sales_usd": 765.95
+    },
+    {
+      "packs": 12,
+      "boxes": 0.33,
+      "pack_spend_usd": 53.88,
+      "mean_cards_owned": 76.85,
+      "pct_complete": 30.5,
+      "next_pack_dupe_pct": 42.23,
+      "next_pack_new_ev_usd": 1.67,
+      "mean_missing_singles_usd": 728.51,
+      "mean_total_cost_usd": 782.39,
+      "median_total_cost_usd": 788.18,
+      "p10_total_cost_usd": 750.73,
+      "p90_total_cost_usd": 794.78,
+      "mean_net_after_dupe_sales_usd": 782.16
+    },
+    {
+      "packs": 18,
+      "boxes": 0.5,
+      "pack_spend_usd": 80.82,
+      "mean_cards_owned": 102.16,
+      "pct_complete": 40.54,
+      "next_pack_dupe_pct": 55.81,
+      "next_pack_new_ev_usd": 1.55,
+      "mean_missing_singles_usd": 718.82,
+      "mean_total_cost_usd": 799.64,
+      "median_total_cost_usd": 807.32,
+      "p10_total_cost_usd": 767.17,
+      "p90_total_cost_usd": 816.22,
+      "mean_net_after_dupe_sales_usd": 799.13
+    },
+    {
+      "packs": 36,
+      "boxes": 1.0,
+      "pack_spend_usd": 161.64,
+      "mean_cards_owned": 148.14,
+      "pct_complete": 58.79,
+      "next_pack_dupe_pct": 79.45,
+      "next_pack_new_ev_usd": 1.31,
+      "mean_missing_singles_usd": 693.17,
+      "mean_total_cost_usd": 854.81,
+      "median_total_cost_usd": 865.54,
+      "p10_total_cost_usd": 818.89,
+      "p90_total_cost_usd": 882.14,
+      "mean_net_after_dupe_sales_usd": 852.83
+    },
+    {
+      "packs": 72,
+      "boxes": 2.0,
+      "pack_spend_usd": 323.28,
+      "mean_cards_owned": 182.05,
+      "pct_complete": 72.24,
+      "next_pack_dupe_pct": 93.99,
+      "next_pack_new_ev_usd": 1.09,
+      "mean_missing_singles_usd": 650.56,
+      "mean_total_cost_usd": 973.84,
+      "median_total_cost_usd": 977.08,
+      "p10_total_cost_usd": 921.08,
+      "p90_total_cost_usd": 1017.78,
+      "mean_net_after_dupe_sales_usd": 966.43
+    },
+    {
+      "packs": 108,
+      "boxes": 3.0,
+      "pack_spend_usd": 484.92,
+      "mean_cards_owned": 194.39,
+      "pct_complete": 77.14,
+      "next_pack_dupe_pct": 96.98,
+      "next_pack_new_ev_usd": 0.97,
+      "mean_missing_singles_usd": 613.65,
+      "mean_total_cost_usd": 1098.57,
+      "median_total_cost_usd": 1104.62,
+      "p10_total_cost_usd": 1035.97,
+      "p90_total_cost_usd": 1154.97,
+      "mean_net_after_dupe_sales_usd": 1082.87
+    },
+    {
+      "packs": 180,
+      "boxes": 5.0,
+      "pack_spend_usd": 808.2,
+      "mean_cards_owned": 207.51,
+      "pct_complete": 82.34,
+      "next_pack_dupe_pct": 98.25,
+      "next_pack_new_ev_usd": 0.8,
+      "mean_missing_singles_usd": 550.25,
+      "mean_total_cost_usd": 1358.45,
+      "median_total_cost_usd": 1362.5,
+      "p10_total_cost_usd": 1283.85,
+      "p90_total_cost_usd": 1427.3,
+      "mean_net_after_dupe_sales_usd": 1319.4
+    },
+    {
+      "packs": 216,
+      "boxes": 6.0,
+      "pack_spend_usd": 969.84,
+      "mean_cards_owned": 212.21,
+      "pct_complete": 84.21,
+      "next_pack_dupe_pct": 98.53,
+      "next_pack_new_ev_usd": 0.74,
+      "mean_missing_singles_usd": 522.33,
+      "mean_total_cost_usd": 1492.17,
+      "median_total_cost_usd": 1496.54,
+      "p10_total_cost_usd": 1413.94,
+      "p90_total_cost_usd": 1564.94,
+      "mean_net_after_dupe_sales_usd": 1438.66
+    },
+    {
+      "packs": 360,
+      "boxes": 10.0,
+      "pack_spend_usd": 1616.4,
+      "mean_cards_owned": 225.15,
+      "pct_complete": 89.35,
+      "next_pack_dupe_pct": 99.18,
+      "next_pack_new_ev_usd": 0.55,
+      "mean_missing_singles_usd": 430.31,
+      "mean_total_cost_usd": 2046.71,
+      "median_total_cost_usd": 2049.25,
+      "p10_total_cost_usd": 1957.85,
+      "p90_total_cost_usd": 2132.1,
+      "mean_net_after_dupe_sales_usd": 1922.48
+    }
+  ],
+  "edge_cases": {
+    "god_pack_sir_only": {
+      "mean_packs": 3051.8,
+      "median_packs": 2805.0,
+      "p10_packs": 1690.0,
+      "p90_packs": 4709.0,
+      "p99_packs": 7271.0,
+      "mean_boxes": 84.8,
+      "median_boxes": 77.9,
+      "mean_usd": 13702.76,
+      "median_usd": 12594.45,
+      "p10_usd": 7588.1,
+      "p90_usd": 21143.41,
+      "p99_usd": 32646.79,
+      "savings_vs_solo_pct": 13.6
+    },
+    "god_pack_sir_and_gold": {
+      "mean_packs": 2666.5,
+      "median_packs": 2485.0,
+      "p10_packs": 1469.0,
+      "p90_packs": 4086.0,
+      "p99_packs": 6032.0,
+      "mean_boxes": 74.1,
+      "median_boxes": 69.0,
+      "mean_usd": 11972.61,
+      "median_usd": 11157.65,
+      "p10_usd": 6595.81,
+      "p90_usd": 18346.14,
+      "p99_usd": 27083.72,
+      "savings_vs_solo_pct": 24.5
+    },
+    "no_duplicate_chase": {
+      "mean_packs": 1419.1,
+      "median_packs": 1355.0,
+      "p10_packs": 989.0,
+      "p90_packs": 1931.0,
+      "p99_packs": 2636.0,
+      "mean_boxes": 39.4,
+      "median_boxes": 37.6,
+      "mean_usd": 6371.94,
+      "median_usd": 6083.95,
+      "p10_usd": 4440.61,
+      "p90_usd": 8670.19,
+      "p99_usd": 11835.64,
+      "savings_vs_solo_pct": 59.8
+    }
+  },
+  "comparisons": {
+    "real_vs_uniform_ratio": 23.3,
+    "solo_vs_pure_singles_ratio": 21.1,
+    "pure_singles_savings_pct": 95.3,
+    "one_box_plus_singles_savings_pct": 94.6,
+    "one_box_fun_premium_usd": 104.11,
+    "pikachu_rip_vs_single_ratio": 20.7,
+    "full_vs_main_ratio": 7.2,
+    "rev_holo_mean_packs": 504.5
+  },
+  "binder": {
+    "milestones": [
+      {
+        "label": "25%",
+        "cards": 63,
+        "mean_packs": 9.8,
+        "median_packs": 10.0,
+        "mean_cost_usd": 43.83,
+        "pct_of_total_packs": 0.28
+      },
+      {
+        "label": "50%",
+        "cards": 126,
+        "mean_packs": 26.0,
+        "median_packs": 26.0,
+        "mean_cost_usd": 116.81,
+        "pct_of_total_packs": 0.74
+      },
+      {
+        "label": "75%",
+        "cards": 189,
+        "mean_packs": 89.5,
+        "median_packs": 88.0,
+        "mean_cost_usd": 401.63,
+        "pct_of_total_packs": 2.53
+      },
+      {
+        "label": "90%",
+        "cards": 227,
+        "mean_packs": 385.0,
+        "median_packs": 381.0,
+        "mean_cost_usd": 1728.43,
+        "pct_of_total_packs": 10.9
+      },
+      {
+        "label": "95%",
+        "cards": 239,
+        "mean_packs": 691.0,
+        "median_packs": 681.0,
+        "mean_cost_usd": 3102.37,
+        "pct_of_total_packs": 19.56
+      },
+      {
+        "label": "98%",
+        "cards": 247,
+        "mean_packs": 1307.5,
+        "median_packs": 1267.0,
+        "mean_cost_usd": 5870.64,
+        "pct_of_total_packs": 37.01
+      },
+      {
+        "label": "99%",
+        "cards": 249,
+        "mean_packs": 1702.1,
+        "median_packs": 1638.0,
+        "mean_cost_usd": 7642.41,
+        "pct_of_total_packs": 48.18
+      },
+      {
+        "label": "100%",
+        "cards": 252,
+        "mean_packs": 3533.0,
+        "median_packs": 3290.0,
+        "mean_cost_usd": 15863.14,
+        "pct_of_total_packs": 100.0
+      }
+    ],
+    "last_card_mean_packs": 1022.3,
+    "last_card_median_packs": 696.0,
+    "last_card_mean_usd": 4590.27,
+    "last_5pct_mean_packs": 2842.0,
+    "last_5pct_share_pct": 80.44,
+    "last_10pct_share_pct": 89.1,
+    "binder_curve": [
+      {
+        "packs": 0,
+        "cost_usd": 0.0,
+        "cards": 0.0,
+        "pct": 0.0,
+        "sir_owned": 0.0,
+        "hr_owned": 0.0
+      },
+      {
+        "packs": 1,
+        "cost_usd": 4.49,
+        "cards": 8.14,
+        "pct": 3.23,
+        "sir_owned": 0.01,
+        "hr_owned": 0.01
+      },
+      {
+        "packs": 2,
+        "cost_usd": 8.98,
+        "cards": 15.92,
+        "pct": 6.32,
+        "sir_owned": 0.02,
+        "hr_owned": 0.01
+      },
+      {
+        "packs": 5,
+        "cost_usd": 22.45,
+        "cards": 37.21,
+        "pct": 14.76,
+        "sir_owned": 0.06,
+        "hr_owned": 0.03
+      },
+      {
+        "packs": 10,
+        "cost_usd": 44.9,
+        "cards": 66.78,
+        "pct": 26.5,
+        "sir_owned": 0.11,
+        "hr_owned": 0.05
+      },
+      {
+        "packs": 18,
+        "cost_usd": 80.82,
+        "cards": 102.16,
+        "pct": 40.54,
+        "sir_owned": 0.21,
+        "hr_owned": 0.09
+      },
+      {
+        "packs": 25,
+        "cost_usd": 112.25,
+        "cards": 124.33,
+        "pct": 49.34,
+        "sir_owned": 0.28,
+        "hr_owned": 0.13
+      },
+      {
+        "packs": 36,
+        "cost_usd": 161.64,
+        "cards": 148.14,
+        "pct": 58.79,
+        "sir_owned": 0.41,
+        "hr_owned": 0.19
+      },
+      {
+        "packs": 50,
+        "cost_usd": 224.5,
+        "cards": 166.53,
+        "pct": 66.09,
+        "sir_owned": 0.56,
+        "hr_owned": 0.26
+      },
+      {
+        "packs": 72,
+        "cost_usd": 323.28,
+        "cards": 182.05,
+        "pct": 72.24,
+        "sir_owned": 0.8,
+        "hr_owned": 0.37
+      },
+      {
+        "packs": 100,
+        "cost_usd": 449.0,
+        "cards": 192.3,
+        "pct": 76.31,
+        "sir_owned": 1.09,
+        "hr_owned": 0.51
+      },
+      {
+        "packs": 150,
+        "cost_usd": 673.5,
+        "cards": 202.85,
+        "pct": 80.5,
+        "sir_owned": 1.6,
+        "hr_owned": 0.74
+      },
+      {
+        "packs": 200,
+        "cost_usd": 898.0,
+        "cards": 210.22,
+        "pct": 83.42,
+        "sir_owned": 2.08,
+        "hr_owned": 0.97
+      },
+      {
+        "packs": 300,
+        "cost_usd": 1347.0,
+        "cards": 220.65,
+        "pct": 87.56,
+        "sir_owned": 2.96,
+        "hr_owned": 1.4
+      },
+      {
+        "packs": 500,
+        "cost_usd": 2245.0,
+        "cards": 232.58,
+        "pct": 92.3,
+        "sir_owned": 4.48,
+        "hr_owned": 2.14
+      },
+      {
+        "packs": 750,
+        "cost_usd": 3367.5,
+        "cards": 240.04,
+        "pct": 95.25,
+        "sir_owned": 5.98,
+        "hr_owned": 2.91
+      },
+      {
+        "packs": 1000,
+        "cost_usd": 4490.0,
+        "cards": 243.98,
+        "pct": 96.82,
+        "sir_owned": 7.14,
+        "hr_owned": 3.52
+      },
+      {
+        "packs": 1500,
+        "cost_usd": 6735.0,
+        "cards": 247.79,
+        "pct": 98.33,
+        "sir_owned": 8.71,
+        "hr_owned": 4.41
+      },
+      {
+        "packs": 2000,
+        "cost_usd": 8980.0,
+        "cards": 249.55,
+        "pct": 99.03,
+        "sir_owned": 9.64,
+        "hr_owned": 4.98
+      },
+      {
+        "packs": 2500,
+        "cost_usd": 11225.0,
+        "cards": 250.52,
+        "pct": 99.41,
+        "sir_owned": 10.2,
+        "hr_owned": 5.34
+      },
+      {
+        "packs": 3000,
+        "cost_usd": 13470.0,
+        "cards": 251.1,
+        "pct": 99.64,
+        "sir_owned": 10.52,
+        "hr_owned": 5.58
+      },
+      {
+        "packs": 3500,
+        "cost_usd": 15715.0,
+        "cards": 251.44,
+        "pct": 99.78,
+        "sir_owned": 10.72,
+        "hr_owned": 5.73
+      },
+      {
+        "packs": 4000,
+        "cost_usd": 17960.0,
+        "cards": 251.66,
+        "pct": 99.86,
+        "sir_owned": 10.83,
+        "hr_owned": 5.83
+      },
+      {
+        "packs": 5000,
+        "cost_usd": 22450.0,
+        "cards": 251.87,
+        "pct": 99.95,
+        "sir_owned": 10.94,
+        "hr_owned": 5.93
+      },
+      {
+        "packs": 6000,
+        "cost_usd": 26940.0,
+        "cards": 251.95,
+        "pct": 99.98,
+        "sir_owned": 10.98,
+        "hr_owned": 5.97
+      }
+    ],
+    "hero_collector_max_pack": 3572
+  },
+  "hero_collector_cards": [
+    {
+      "tier": "common",
+      "first_pack": 1
+    },
+    {
+      "tier": "common",
+      "first_pack": 4
+    },
+    {
+      "tier": "common",
+      "first_pack": 1
+    },
+    {
+      "tier": "common",
+      "first_pack": 34
+    },
+    {
+      "tier": "common",
+      "first_pack": 35
+    },
+    {
+      "tier": "common",
+      "first_pack": 13
+    },
+    {
+      "tier": "common",
+      "first_pack": 2
+    },
+    {
+      "tier": "common",
+      "first_pack": 14
+    },
+    {
+      "tier": "common",
+      "first_pack": 3
+    },
+    {
+      "tier": "common",
+      "first_pack": 21
+    },
+    {
+      "tier": "common",
+      "first_pack": 11
+    },
+    {
+      "tier": "common",
+      "first_pack": 41
+    },
+    {
+      "tier": "common",
+      "first_pack": 3
+    },
+    {
+      "tier": "common",
+      "first_pack": 7
+    },
+    {
+      "tier": "common",
+      "first_pack": 25
+    },
+    {
+      "tier": "common",
+      "first_pack": 15
+    },
+    {
+      "tier": "common",
+      "first_pack": 2
+    },
+    {
+      "tier": "common",
+      "first_pack": 16
+    },
+    {
+      "tier": "common",
+      "first_pack": 10
+    },
+    {
+      "tier": "common",
+      "first_pack": 19
+    },
+    {
+      "tier": "common",
+      "first_pack": 7
+    },
+    {
+      "tier": "common",
+      "first_pack": 3
+    },
+    {
+      "tier": "common",
+      "first_pack": 12
+    },
+    {
+      "tier": "common",
+      "first_pack": 20
+    },
+    {
+      "tier": "common",
+      "first_pack": 14
+    },
+    {
+      "tier": "common",
+      "first_pack": 2
+    },
+    {
+      "tier": "common",
+      "first_pack": 5
+    },
+    {
+      "tier": "common",
+      "first_pack": 16
+    },
+    {
+      "tier": "common",
+      "first_pack": 65
+    },
+    {
+      "tier": "common",
+      "first_pack": 20
+    },
+    {
+      "tier": "common",
+      "first_pack": 56
+    },
+    {
+      "tier": "common",
+      "first_pack": 9
+    },
+    {
+      "tier": "common",
+      "first_pack": 7
+    },
+    {
+      "tier": "common",
+      "first_pack": 6
+    },
+    {
+      "tier": "common",
+      "first_pack": 6
+    },
+    {
+      "tier": "common",
+      "first_pack": 12
+    },
+    {
+      "tier": "common",
+      "first_pack": 8
+    },
+    {
+      "tier": "common",
+      "first_pack": 30
+    },
+    {
+      "tier": "common",
+      "first_pack": 7
+    },
+    {
+      "tier": "common",
+      "first_pack": 17
+    },
+    {
+      "tier": "common",
+      "first_pack": 19
+    },
+    {
+      "tier": "common",
+      "first_pack": 13
+    },
+    {
+      "tier": "common",
+      "first_pack": 16
+    },
+    {
+      "tier": "common",
+      "first_pack": 45
+    },
+    {
+      "tier": "common",
+      "first_pack": 27
+    },
+    {
+      "tier": "common",
+      "first_pack": 2
+    },
+    {
+      "tier": "common",
+      "first_pack": 14
+    },
+    {
+      "tier": "common",
+      "first_pack": 3
+    },
+    {
+      "tier": "common",
+      "first_pack": 12
+    },
+    {
+      "tier": "common",
+      "first_pack": 68
+    },
+    {
+      "tier": "common",
+      "first_pack": 48
+    },
+    {
+      "tier": "common",
+      "first_pack": 1
+    },
+    {
+      "tier": "common",
+      "first_pack": 8
+    },
+    {
+      "tier": "common",
+      "first_pack": 42
+    },
+    {
+      "tier": "common",
+      "first_pack": 19
+    },
+    {
+      "tier": "common",
+      "first_pack": 36
+    },
+    {
+      "tier": "common",
+      "first_pack": 46
+    },
+    {
+      "tier": "common",
+      "first_pack": 16
+    },
+    {
+      "tier": "common",
+      "first_pack": 16
+    },
+    {
+      "tier": "common",
+      "first_pack": 25
+    },
+    {
+      "tier": "common",
+      "first_pack": 65
+    },
+    {
+      "tier": "common",
+      "first_pack": 21
+    },
+    {
+      "tier": "common",
+      "first_pack": 13
+    },
+    {
+      "tier": "common",
+      "first_pack": 51
+    },
+    {
+      "tier": "common",
+      "first_pack": 4
+    },
+    {
+      "tier": "common",
+      "first_pack": 1
+    },
+    {
+      "tier": "common",
+      "first_pack": 41
+    },
+    {
+      "tier": "common",
+      "first_pack": 13
+    },
+    {
+      "tier": "common",
+      "first_pack": 21
+    },
+    {
+      "tier": "common",
+      "first_pack": 22
+    },
+    {
+      "tier": "common",
+      "first_pack": 4
+    },
+    {
+      "tier": "common",
+      "first_pack": 15
+    },
+    {
+      "tier": "common",
+      "first_pack": 26
+    },
+    {
+      "tier": "common",
+      "first_pack": 17
+    },
+    {
+      "tier": "common",
+      "first_pack": 7
+    },
+    {
+      "tier": "common",
+      "first_pack": 5
+    },
+    {
+      "tier": "common",
+      "first_pack": 9
+    },
+    {
+      "tier": "common",
+      "first_pack": 70
+    },
+    {
+      "tier": "common",
+      "first_pack": 4
+    },
+    {
+      "tier": "common",
+      "first_pack": 27
+    },
+    {
+      "tier": "common",
+      "first_pack": 1
+    },
+    {
+      "tier": "common",
+      "first_pack": 36
+    },
+    {
+      "tier": "common",
+      "first_pack": 16
+    },
+    {
+      "tier": "common",
+      "first_pack": 13
+    },
+    {
+      "tier": "common",
+      "first_pack": 1
+    },
+    {
+      "tier": "common",
+      "first_pack": 35
+    },
+    {
+      "tier": "common",
+      "first_pack": 67
+    },
+    {
+      "tier": "common",
+      "first_pack": 33
+    },
+    {
+      "tier": "uncommon",
+      "first_pack": 101
+    },
+    {
+      "tier": "uncommon",
+      "first_pack": 5
+    },
+    {
+      "tier": "uncommon",
+      "first_pack": 15
+    },
+    {
+      "tier": "uncommon",
+      "first_pack": 19
+    },
+    {
+      "tier": "uncommon",
+      "first_pack": 17
+    },
+    {
+      "tier": "uncommon",
+      "first_pack": 39
+    },
+    {
+      "tier": "uncommon",
+      "first_pack": 46
+    },
+    {
+      "tier": "uncommon",
+      "first_pack": 5
+    },
+    {
+      "tier": "uncommon",
+      "first_pack": 3
+    },
+    {
+      "tier": "uncommon",
+      "first_pack": 15
+    },
+    {
+      "tier": "uncommon",
+      "first_pack": 53
+    },
+    {
+      "tier": "uncommon",
+      "first_pack": 11
+    },
+    {
+      "tier": "uncommon",
+      "first_pack": 25
+    },
+    {
+      "tier": "uncommon",
+      "first_pack": 43
+    },
+    {
+      "tier": "uncommon",
+      "first_pack": 10
+    },
+    {
+      "tier": "uncommon",
+      "first_pack": 16
+    },
+    {
+      "tier": "uncommon",
+      "first_pack": 34
+    },
+    {
+      "tier": "uncommon",
+      "first_pack": 27
+    },
+    {
+      "tier": "uncommon",
+      "first_pack": 6
+    },
+    {
+      "tier": "uncommon",
+      "first_pack": 46
+    },
+    {
+      "tier": "uncommon",
+      "first_pack": 77
+    },
+    {
+      "tier": "uncommon",
+      "first_pack": 6
+    },
+    {
+      "tier": "uncommon",
+      "first_pack": 45
+    },
+    {
+      "tier": "uncommon",
+      "first_pack": 17
+    },
+    {
+      "tier": "uncommon",
+      "first_pack": 11
+    },
+    {
+      "tier": "uncommon",
+      "first_pack": 22
+    },
+    {
+      "tier": "uncommon",
+      "first_pack": 24
+    },
+    {
+      "tier": "uncommon",
+      "first_pack": 7
+    },
+    {
+      "tier": "uncommon",
+      "first_pack": 39
+    },
+    {
+      "tier": "uncommon",
+      "first_pack": 47
+    },
+    {
+      "tier": "uncommon",
+      "first_pack": 4
+    },
+    {
+      "tier": "uncommon",
+      "first_pack": 19
+    },
+    {
+      "tier": "uncommon",
+      "first_pack": 22
+    },
+    {
+      "tier": "uncommon",
+      "first_pack": 32
+    },
+    {
+      "tier": "uncommon",
+      "first_pack": 12
+    },
+    {
+      "tier": "uncommon",
+      "first_pack": 3
+    },
+    {
+      "tier": "uncommon",
+      "first_pack": 22
+    },
+    {
+      "tier": "uncommon",
+      "first_pack": 2
+    },
+    {
+      "tier": "uncommon",
+      "first_pack": 9
+    },
+    {
+      "tier": "uncommon",
+      "first_pack": 4
+    },
+    {
+      "tier": "uncommon",
+      "first_pack": 2
+    },
+    {
+      "tier": "uncommon",
+      "first_pack": 11
+    },
+    {
+      "tier": "uncommon",
+      "first_pack": 38
+    },
+    {
+      "tier": "uncommon",
+      "first_pack": 4
+    },
+    {
+      "tier": "uncommon",
+      "first_pack": 25
+    },
+    {
+      "tier": "uncommon",
+      "first_pack": 29
+    },
+    {
+      "tier": "uncommon",
+      "first_pack": 30
+    },
+    {
+      "tier": "uncommon",
+      "first_pack": 9
+    },
+    {
+      "tier": "uncommon",
+      "first_pack": 2
+    },
+    {
+      "tier": "uncommon",
+      "first_pack": 14
+    },
+    {
+      "tier": "uncommon",
+      "first_pack": 12
+    },
+    {
+      "tier": "uncommon",
+      "first_pack": 4
+    },
+    {
+      "tier": "uncommon",
+      "first_pack": 8
+    },
+    {
+      "tier": "uncommon",
+      "first_pack": 14
+    },
+    {
+      "tier": "uncommon",
+      "first_pack": 28
+    },
+    {
+      "tier": "uncommon",
+      "first_pack": 38
+    },
+    {
+      "tier": "uncommon",
+      "first_pack": 14
+    },
+    {
+      "tier": "uncommon",
+      "first_pack": 5
+    },
+    {
+      "tier": "uncommon",
+      "first_pack": 17
+    },
+    {
+      "tier": "uncommon",
+      "first_pack": 25
+    },
+    {
+      "tier": "uncommon",
+      "first_pack": 57
+    },
+    {
+      "tier": "rare",
+      "first_pack": 43
+    },
+    {
+      "tier": "rare",
+      "first_pack": 6
+    },
+    {
+      "tier": "rare",
+      "first_pack": 7
+    },
+    {
+      "tier": "rare",
+      "first_pack": 13
+    },
+    {
+      "tier": "rare",
+      "first_pack": 45
+    },
+    {
+      "tier": "rare",
+      "first_pack": 26
+    },
+    {
+      "tier": "rare",
+      "first_pack": 26
+    },
+    {
+      "tier": "rare",
+      "first_pack": 8
+    },
+    {
+      "tier": "rare",
+      "first_pack": 8
+    },
+    {
+      "tier": "rare",
+      "first_pack": 20
+    },
+    {
+      "tier": "rare",
+      "first_pack": 11
+    },
+    {
+      "tier": "rare",
+      "first_pack": 6
+    },
+    {
+      "tier": "rare",
+      "first_pack": 40
+    },
+    {
+      "tier": "rare",
+      "first_pack": 8
+    },
+    {
+      "tier": "rare",
+      "first_pack": 6
+    },
+    {
+      "tier": "rare",
+      "first_pack": 19
+    },
+    {
+      "tier": "double_rare",
+      "first_pack": 109
+    },
+    {
+      "tier": "double_rare",
+      "first_pack": 55
+    },
+    {
+      "tier": "double_rare",
+      "first_pack": 12
+    },
+    {
+      "tier": "double_rare",
+      "first_pack": 26
+    },
+    {
+      "tier": "double_rare",
+      "first_pack": 54
+    },
+    {
+      "tier": "double_rare",
+      "first_pack": 145
+    },
+    {
+      "tier": "double_rare",
+      "first_pack": 182
+    },
+    {
+      "tier": "double_rare",
+      "first_pack": 4
+    },
+    {
+      "tier": "double_rare",
+      "first_pack": 75
+    },
+    {
+      "tier": "double_rare",
+      "first_pack": 4
+    },
+    {
+      "tier": "double_rare",
+      "first_pack": 242
+    },
+    {
+      "tier": "double_rare",
+      "first_pack": 109
+    },
+    {
+      "tier": "double_rare",
+      "first_pack": 80
+    },
+    {
+      "tier": "double_rare",
+      "first_pack": 17
+    },
+    {
+      "tier": "double_rare",
+      "first_pack": 54
+    },
+    {
+      "tier": "double_rare",
+      "first_pack": 141
+    },
+    {
+      "tier": "double_rare",
+      "first_pack": 10
+    },
+    {
+      "tier": "double_rare",
+      "first_pack": 23
+    },
+    {
+      "tier": "ace_spec",
+      "first_pack": 334
+    },
+    {
+      "tier": "ace_spec",
+      "first_pack": 67
+    },
+    {
+      "tier": "ace_spec",
+      "first_pack": 124
+    },
+    {
+      "tier": "ace_spec",
+      "first_pack": 252
+    },
+    {
+      "tier": "ace_spec",
+      "first_pack": 6
+    },
+    {
+      "tier": "ace_spec",
+      "first_pack": 279
+    },
+    {
+      "tier": "ace_spec",
+      "first_pack": 55
+    },
+    {
+      "tier": "ace_spec",
+      "first_pack": 406
+    },
+    {
+      "tier": "illustration_rare",
+      "first_pack": 123
+    },
+    {
+      "tier": "illustration_rare",
+      "first_pack": 817
+    },
+    {
+      "tier": "illustration_rare",
+      "first_pack": 123
+    },
+    {
+      "tier": "illustration_rare",
+      "first_pack": 179
+    },
+    {
+      "tier": "illustration_rare",
+      "first_pack": 636
+    },
+    {
+      "tier": "illustration_rare",
+      "first_pack": 1048
+    },
+    {
+      "tier": "illustration_rare",
+      "first_pack": 380
+    },
+    {
+      "tier": "illustration_rare",
+      "first_pack": 1011
+    },
+    {
+      "tier": "illustration_rare",
+      "first_pack": 216
+    },
+    {
+      "tier": "illustration_rare",
+      "first_pack": 177
+    },
+    {
+      "tier": "illustration_rare",
+      "first_pack": 575
+    },
+    {
+      "tier": "illustration_rare",
+      "first_pack": 77
+    },
+    {
+      "tier": "illustration_rare",
+      "first_pack": 290
+    },
+    {
+      "tier": "illustration_rare",
+      "first_pack": 424
+    },
+    {
+      "tier": "illustration_rare",
+      "first_pack": 17
+    },
+    {
+      "tier": "illustration_rare",
+      "first_pack": 161
+    },
+    {
+      "tier": "illustration_rare",
+      "first_pack": 60
+    },
+    {
+      "tier": "illustration_rare",
+      "first_pack": 33
+    },
+    {
+      "tier": "illustration_rare",
+      "first_pack": 263
+    },
+    {
+      "tier": "illustration_rare",
+      "first_pack": 153
+    },
+    {
+      "tier": "illustration_rare",
+      "first_pack": 457
+    },
+    {
+      "tier": "illustration_rare",
+      "first_pack": 103
+    },
+    {
+      "tier": "illustration_rare",
+      "first_pack": 134
+    },
+    {
+      "tier": "ultra_rare",
+      "first_pack": 314
+    },
+    {
+      "tier": "ultra_rare",
+      "first_pack": 213
+    },
+    {
+      "tier": "ultra_rare",
+      "first_pack": 191
+    },
+    {
+      "tier": "ultra_rare",
+      "first_pack": 64
+    },
+    {
+      "tier": "ultra_rare",
+      "first_pack": 481
+    },
+    {
+      "tier": "ultra_rare",
+      "first_pack": 579
+    },
+    {
+      "tier": "ultra_rare",
+      "first_pack": 356
+    },
+    {
+      "tier": "ultra_rare",
+      "first_pack": 75
+    },
+    {
+      "tier": "ultra_rare",
+      "first_pack": 61
+    },
+    {
+      "tier": "ultra_rare",
+      "first_pack": 187
+    },
+    {
+      "tier": "ultra_rare",
+      "first_pack": 329
+    },
+    {
+      "tier": "ultra_rare",
+      "first_pack": 86
+    },
+    {
+      "tier": "ultra_rare",
+      "first_pack": 426
+    },
+    {
+      "tier": "ultra_rare",
+      "first_pack": 84
+    },
+    {
+      "tier": "ultra_rare",
+      "first_pack": 199
+    },
+    {
+      "tier": "ultra_rare",
+      "first_pack": 594
+    },
+    {
+      "tier": "ultra_rare",
+      "first_pack": 399
+    },
+    {
+      "tier": "ultra_rare",
+      "first_pack": 254
+    },
+    {
+      "tier": "ultra_rare",
+      "first_pack": 1520
+    },
+    {
+      "tier": "ultra_rare",
+      "first_pack": 181
+    },
+    {
+      "tier": "ultra_rare",
+      "first_pack": 130
+    },
+    {
+      "tier": "sir",
+      "first_pack": 529
+    },
+    {
+      "tier": "sir",
+      "first_pack": 752
+    },
+    {
+      "tier": "sir",
+      "first_pack": 545
+    },
+    {
+      "tier": "sir",
+      "first_pack": 409
+    },
+    {
+      "tier": "sir",
+      "first_pack": 1857
+    },
+    {
+      "tier": "sir",
+      "first_pack": 345
+    },
+    {
+      "tier": "sir",
+      "first_pack": 225
+    },
+    {
+      "tier": "sir",
+      "first_pack": 1022
+    },
+    {
+      "tier": "sir",
+      "first_pack": 40
+    },
+    {
+      "tier": "sir",
+      "first_pack": 9
+    },
+    {
+      "tier": "sir",
+      "first_pack": 100
+    },
+    {
+      "tier": "hyper_rare",
+      "first_pack": 7
+    },
+    {
+      "tier": "hyper_rare",
+      "first_pack": 3572
+    },
+    {
+      "tier": "hyper_rare",
+      "first_pack": 24
+    },
+    {
+      "tier": "hyper_rare",
+      "first_pack": 310
+    },
+    {
+      "tier": "hyper_rare",
+      "first_pack": 830
+    },
+    {
+      "tier": "hyper_rare",
+      "first_pack": 2803
+    }
+  ],
+  "solo_histogram": [
+    {
+      "bin_start": 0,
+      "bin_end": 250,
+      "pct": 0.0
+    },
+    {
+      "bin_start": 250,
+      "bin_end": 500,
+      "pct": 0.0
+    },
+    {
+      "bin_start": 500,
+      "bin_end": 750,
+      "pct": 0.0
+    },
+    {
+      "bin_start": 750,
+      "bin_end": 1000,
+      "pct": 0.005
+    },
+    {
+      "bin_start": 1000,
+      "bin_end": 1250,
+      "pct": 0.117
+    },
+    {
+      "bin_start": 1250,
+      "bin_end": 1500,
+      "pct": 0.718
+    },
+    {
+      "bin_start": 1500,
+      "bin_end": 1750,
+      "pct": 2.131
+    },
+    {
+      "bin_start": 1750,
+      "bin_end": 2000,
+      "pct": 4.104
+    },
+    {
+      "bin_start": 2000,
+      "bin_end": 2250,
+      "pct": 6.229
+    },
+    {
+      "bin_start": 2250,
+      "bin_end": 2500,
+      "pct": 7.94
+    },
+    {
+      "bin_start": 2500,
+      "bin_end": 2750,
+      "pct": 8.939
+    },
+    {
+      "bin_start": 2750,
+      "bin_end": 3000,
+      "pct": 9.252
+    },
+    {
+      "bin_start": 3000,
+      "bin_end": 3250,
+      "pct": 9.027
+    },
+    {
+      "bin_start": 3250,
+      "bin_end": 3500,
+      "pct": 8.277
+    },
+    {
+      "bin_start": 3500,
+      "bin_end": 3750,
+      "pct": 7.441
+    },
+    {
+      "bin_start": 3750,
+      "bin_end": 4000,
+      "pct": 6.457
+    },
+    {
+      "bin_start": 4000,
+      "bin_end": 4250,
+      "pct": 5.507
+    },
+    {
+      "bin_start": 4250,
+      "bin_end": 4500,
+      "pct": 4.592
+    },
+    {
+      "bin_start": 4500,
+      "bin_end": 4750,
+      "pct": 3.778
+    },
+    {
+      "bin_start": 4750,
+      "bin_end": 5000,
+      "pct": 3.121
+    },
+    {
+      "bin_start": 5000,
+      "bin_end": 5250,
+      "pct": 2.489
+    },
+    {
+      "bin_start": 5250,
+      "bin_end": 5500,
+      "pct": 2.005
+    },
+    {
+      "bin_start": 5500,
+      "bin_end": 5750,
+      "pct": 1.612
+    },
+    {
+      "bin_start": 5750,
+      "bin_end": 6000,
+      "pct": 1.286
+    },
+    {
+      "bin_start": 6000,
+      "bin_end": 6250,
+      "pct": 1.022
+    },
+    {
+      "bin_start": 6250,
+      "bin_end": 6500,
+      "pct": 0.826
+    },
+    {
+      "bin_start": 6500,
+      "bin_end": 6750,
+      "pct": 0.656
+    },
+    {
+      "bin_start": 6750,
+      "bin_end": 7000,
+      "pct": 0.516
+    },
+    {
+      "bin_start": 7000,
+      "bin_end": 7250,
+      "pct": 0.41
+    },
+    {
+      "bin_start": 7250,
+      "bin_end": 7500,
+      "pct": 0.333
+    },
+    {
+      "bin_start": 7500,
+      "bin_end": 7750,
+      "pct": 0.259
+    },
+    {
+      "bin_start": 7750,
+      "bin_end": 8000,
+      "pct": 0.202
+    },
+    {
+      "bin_start": 8000,
+      "bin_end": 8250,
+      "pct": 0.153
+    },
+    {
+      "bin_start": 8250,
+      "bin_end": 8500,
+      "pct": 0.126
+    },
+    {
+      "bin_start": 8500,
+      "bin_end": 8750,
+      "pct": 0.096
+    },
+    {
+      "bin_start": 8750,
+      "bin_end": 9000,
+      "pct": 0.078
+    },
+    {
+      "bin_start": 9000,
+      "bin_end": 9250,
+      "pct": 0.062
+    },
+    {
+      "bin_start": 9250,
+      "bin_end": 9500,
+      "pct": 0.044
+    },
+    {
+      "bin_start": 9500,
+      "bin_end": 9750,
+      "pct": 0.04
+    },
+    {
+      "bin_start": 9750,
+      "bin_end": 10000,
+      "pct": 0.03
+    }
+  ],
+  "verifications": [
+    {
+      "check": "tier_common",
+      "sim_mean": 109.76,
+      "analytical": 109.784,
+      "se": 0.027,
+      "z_score": 0.89,
+      "pass": true
+    },
+    {
+      "check": "tier_uncommon",
+      "sim_mean": 94.29,
+      "analytical": 94.241,
+      "se": 0.025,
+      "z_score": 1.96,
+      "pass": true
+    },
+    {
+      "check": "tier_rare",
+      "sim_mean": 70.871,
+      "analytical": 70.875,
+      "se": 0.025,
+      "z_score": 0.14,
+      "pass": true
+    },
+    {
+      "check": "tier_double_rare",
+      "sim_mean": 371.483,
+      "analytical": 371.381,
+      "se": 0.133,
+      "z_score": 0.77,
+      "pass": true
+    },
+    {
+      "check": "tier_ace_spec",
+      "sim_mean": 432.141,
+      "analytical": 432.264,
+      "se": 0.195,
+      "z_score": 0.63,
+      "pass": true
+    },
+    {
+      "check": "tier_illustration_rare",
+      "sim_mean": 1120.218,
+      "analytical": 1119.801,
+      "se": 0.379,
+      "z_score": 1.1,
+      "pass": true
+    },
+    {
+      "check": "tier_ultra_rare",
+      "sim_mean": 1135.539,
+      "analytical": 1135.794,
+      "se": 0.392,
+      "z_score": 0.65,
+      "pass": true
+    },
+    {
+      "check": "tier_sir",
+      "sim_mean": 2887.939,
+      "analytical": 2888.578,
+      "se": 1.193,
+      "z_score": 0.54,
+      "pass": true
+    },
+    {
+      "check": "tier_hyper_rare",
+      "sim_mean": 2774.267,
+      "analytical": 2773.585,
+      "se": 1.381,
+      "z_score": 0.49,
+      "pass": true
+    },
+    {
+      "check": "max_SIR_HR_slot9",
+      "sim_mean": 3527.314,
+      "analytical": 3527.069,
+      "se": 1.31,
+      "z_score": 0.19,
+      "pass": true
+    },
+    {
+      "check": "pikachu_ex_sir_238",
+      "sim_mean": 956.642,
+      "analytical": 956.522,
+      "se": 0.958,
+      "z_score": 0.13,
+      "pass": true
+    },
+    {
+      "check": "uniform_252_10perpack",
+      "sim_mean": 151.67,
+      "analytical": 151.618,
+      "se": 0.032,
+      "z_score": 1.64,
+      "pass": true
+    }
+  ],
+  "pack_by_pack_cross_check": {
+    "n_check": 5000,
+    "mean_packs": 3553.18,
+    "se_packs": 18.4,
+    "z_vs_1m_event_jump": 1.08,
+    "pass": true
+  },
+  "max_z_score": 1.96,
+  "all_checks_pass": true
+}
